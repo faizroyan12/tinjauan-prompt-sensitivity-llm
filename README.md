@@ -32,6 +32,10 @@ Metode mengikuti PRISMA-ScR (Tricco dkk., 2018).
 
 ## Status
 
-Sudah: protokol, string pencarian, pencarian otomatis OpenAlex & arXiv.
-Belum: Scopus/WoS/ACL Anthology/Google Scholar/Garuda (manual), deduplikasi, penyaringan,
+Sudah: protokol, string pencarian, pencarian otomatis OpenAlex & arXiv, deduplikasi + penyaringan awal otomatis (`data/screening/`).
+Belum: Scopus/WoS/ACL Anthology/Google Scholar/Garuda (manual), verifikasi manusia atas penyaringan, seleksi teks lengkap,
 ekstraksi, sintesis, naskah.
+
+## Karya Terkait
+
+- Hibatulloh, F. R. (2026). *Netralitas yang dipertanyakan: Studi eksploratif perbandingan perspektif respons model AI generatif berbahasa Indonesia terhadap variasi framing prompt* [Karya ilmiah independen]. https://github.com/faizroyan12/netralitas-yang-dipertanyakan

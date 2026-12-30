@@ -1,0 +1,8 @@
+ALUR PENYARINGAN AWAL (otomatis, belum diverifikasi manusia)
+Rekaman teridentifikasi: OpenAlex 841 + arXiv 426 = 1267
+Duplikat (id/judul sama) dihapus: 285
+Rekaman unik disaring judul-abstrak: 982  (OpenAlex 787, arXiv 195)
+  inklusi_awal : 862
+  mungkin      : 112
+  eksklusi_awal: 8
+Langkah berikut: verifikasi manusia atas kolom verifikasi_manusia (y/t) pada screening_judul_abstrak.csv

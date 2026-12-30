@@ -16,6 +16,8 @@
 
 Studi 1 (*Netralitas yang Dipertanyakan*, Hibatulloh, 2026) menemukan bahwa variasi kecil pada framing prompt berhubungan dengan pergeseran perspektif respons dua model berbahasa Indonesia. Temuan itu berdiri di atas literatur yang tersebar: *prompt sensitivity* (Sclar dkk., 2024; Mizrahi dkk., 2024), variabilitas opini model (Röttger dkk., 2024), *sycophancy* (Sharma dkk., 2024), dan *framing effect* klasik (Tversky & Kahneman, 1981). Scoping review ini memetakan definisi, operasionalisasi, model/bahasa/tugas, temuan, dan celah penelitian — terutama untuk bahasa Indonesia.
 
+Protokol ini berdiri sendiri sebagai karya terpisah dari studi empiris **Netralitas yang Dipertanyakan** (Hibatulloh, 2026); studi tersebut menjadi salah satu titik berangkat, tetapi cakupan review ini adalah literatur internasional yang lebih luas.
+
 ## 3. Pertanyaan Review
 
 1. Bagaimana *prompt sensitivity* dan *framing effect* pada LLM didefinisikan dan dioperasionalkan dalam literatur?
