@@ -30,13 +30,14 @@ Metode mengikuti PRISMA-ScR (Tricco dkk., 2018).
 | `scripts/screen_title_abstract.py` | deduplikasi + penyaringan awal otomatis |
 | `scripts/shortlist.py` | shortlist prioritas A/B/C/D |
 | `scripts/analyze_shortlist.py` | ringkasan tema, tahun, bahasa dari shortlist |
+| `scripts/verification_pack.py` | paket verifikasi tema inti (194 rekaman) untuk penilai |
 | `manuscript/` | (kosong) naskah jurnal |
 | `LICENSE` | CC BY 4.0 |
 
 ## Status
 
-Sudah: protokol, string pencarian, pencarian otomatis OpenAlex & arXiv, deduplikasi + penyaringan awal otomatis, shortlist prioritas A (339 kandidat) + ringkasan tema (`data/screening/`).
-Belum: Scopus/WoS/ACL Anthology/Google Scholar/Garuda (manual), verifikasi manusia atas shortlist, seleksi teks lengkap,
+Sudah: protokol, string pencarian, pencarian otomatis OpenAlex & arXiv, deduplikasi + penyaringan awal otomatis, shortlist prioritas A (339 kandidat) + ringkasan tema, paket verifikasi tema inti (194 rekaman) siap diisi penilai (`data/screening/`).
+Belum: Scopus/WoS/ACL Anthology/Google Scholar/Garuda (manual), verifikasi manusia atas paket tema inti, seleksi teks lengkap,
 ekstraksi, sintesis, naskah.
 
 ## Karya Terkait

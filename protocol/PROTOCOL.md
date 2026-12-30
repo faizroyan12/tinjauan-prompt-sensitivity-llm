@@ -73,6 +73,13 @@ Semua angka di atas adalah **saran otomatis berbasis kata kunci**; belum ada ver
 manusia. Shortlist prioritas A: `data/screening/shortlist_prioritasA.csv` (daftar 40 teratas:
 `shortlist_prioritasA.md`).
 
+**Paket verifikasi manusia (tema inti, N = 194):** `data/screening/verifikasi_paket.csv`
+(plus `verifikasi_paket.md`, berisi 194 rekaman dengan abstrak singkat) — subset prioritas A
+yang temanya termasuk inti review: prompt sensitivity/variation 81; framing 73; prompt
+robustness/perturbation 45; presupposition/false premise 27; order/format 12. Penilai mengisi
+kolom `verifikasi_manusia` (`y`/`t`/`ragu`). Sycophancy dan bias/fairness dipisahkan sebagai
+tema sekunder (masih ada di shortlist A, `tema_sekunder`).
+
 **Ringkasan tema shortlist prioritas A (N = 339):** sycophancy 187; order/format effect 82;
 prompt sensitivity/variation 81; framing effect 73; bias/fairness 60; prompt robustness/
 perturbation 45; presupposition/false premise 27. Tahun: 2022 (1), 2023 (5), 2024 (17),
@@ -100,8 +107,9 @@ Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jen
 - [x] Pencarian OpenAlex dan arXiv dijalankan; hasil + log tersimpan
 - [x] Deduplikasi otomatis (285 duplikat) + penyaringan awal (982 unik)
 - [x] Shortlist prioritas A untuk verifikasi penilai (339 kandidat) + ringkasan tema/bahasa
+- [x] Paket verifikasi tema inti (194 rekaman) siap diisi penilai
 - [ ] Jalankan pencarian manual: Scopus, Web of Science, ACL Anthology, Google Scholar, Garuda/Sinta
-- [ ] Verifikasi manusia atas shortlist (isi `verifikasi_manusia` di `data/screening/screening_judul_abstrak.csv`)
+- [ ] Verifikasi manusia atas paket tema inti (isi `verifikasi_manusia` di `data/screening/verifikasi_paket.csv`)
 - [ ] Seleksi teks lengkap
 - [ ] Ekstraksi data
 - [ ] Sintesis dan penulisan naskah
