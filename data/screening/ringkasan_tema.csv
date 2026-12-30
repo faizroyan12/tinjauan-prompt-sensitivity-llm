@@ -1,0 +1,340 @@
+﻿record_id;judul;tahun;tema
+SR0013;SyPS: Measuring Sycophancy Prompt Sensitivity in Large Language Models;2026;"prompt sensitivity / variation; framing effect; sycophancy"
+SR0002;ProSA: Assessing and Understanding the Prompt Sensitivity of LLMs;2024;prompt sensitivity / variation
+SR0003;POSIX: A Prompt Sensitivity Index For Large Language Models;2024;"prompt sensitivity / variation; order / format effect"
+SR0019;Revisiting Prompt Sensitivity in Large Language Models for Text Classification: The Role of Prompt Underspecification;2026;prompt sensitivity / variation
+SR0026;When Punctuation Matters: A Large-Scale Comparison of Prompt Robustness Methods for LLMs;2025;"prompt sensitivity / variation; prompt robustness / perturbation; order / format effect"
+SR0052;Does Phrasing Matter? Prompt Sensitivity of Portable Large Language Models in Text-Based Sentiment Evaluation;2026;prompt sensitivity / variation
+SR0181;Enhancing Reasoning Capabilities of Small Language Models with Blueprints and Prompt Template Search;2025;"prompt sensitivity / variation; order / format effect"
+SR0185;Anchoring and Framing Effects in Modern LLMs: Comparative Analysis of Cognitive Biases in Language Models;2025;"framing effect; bias / fairness evaluation"
+SR0199;Words Matter: How Prompt Framing Shapes Strategic Behaviour in Large Language Models;2026;"framing effect; bias / fairness evaluation"
+SR0238;Emotional Framing in Prompts Modulates Large Language Model Performance;2026;framing effect
+SR0263;When Wording Steers the Evaluation: Framing Bias in LLM judges;2026;"prompt sensitivity / variation; framing effect; bias / fairness evaluation"
+SR0313;When AI Tells You What You Want to Hear: Sycophantic Behavior of Large Language Models in Dementia Care Settings;2026;"framing effect; sycophancy"
+SR0386;When Truth Is Overridden: Uncovering the Internal Origins of Sycophancy in Large Language Models;2026;"framing effect; sycophancy"
+SR0424;Selective agreement, not sycophancy: investigating opinion dynamics in LLM interactions;2025;"framing effect; sycophancy; order / format effect"
+SR0466;SPINE: Measuring LLM Sycophancy under Sustained Multi-Turn Pressure;2026;"sycophancy; presupposition / false premise; order / format effect"
+SR0467;Bias and Sycophancy in Large Language Models: Measuring Prompt-Induced Response Shifts;2026;"framing effect; sycophancy; order / format effect; bias / fairness evaluation"
+SR0535;The Sycophancy Trap: How LLMs Amplify Cognitive Biases in Human-AI Interaction;2026;"framing effect; sycophancy; bias / fairness evaluation"
+SR0662;Presupposed vs Asserted Falsehoods: Measuring Premise Sycophancy in GPT-4o, Claude Sonnet 4.5, and Gemini 2.0 Flash;2026;"sycophancy; presupposition / false premise"
+SR0713;Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design or: How I learned to start worrying about prompt formatting;2024;order / format effect
+SR0855;Prompt PerturbAItions: Mechanisms of LLM Response Inconsistencies;2026;"prompt sensitivity / variation; prompt robustness / perturbation"
+SR0881;Prompt perturbation and fraction facilitation sometimes strengthen Large Language Model scores;2025;"prompt sensitivity / variation; prompt robustness / perturbation"
+SR0004;Flaw or Artifact? Rethinking Prompt Sensitivity in Evaluating LLMs;2025;prompt sensitivity / variation
+SR0005;Social Bias Evaluation for Large Language Models Requires Prompt Variations;2025;"prompt sensitivity / variation; bias / fairness evaluation"
+SR0012;Exploring LLM Reasoning Through Controlled Prompt Variations;2025;"prompt sensitivity / variation; prompt robustness / perturbation"
+SR0020;A Human-AI Comparative Analysis of Prompt Sensitivity in LLM-Based Relevance Judgment;2025;"prompt sensitivity / variation; sycophancy; prompt robustness / perturbation; order / format effect"
+SR0021;Evaluating and Explaining Prompt Sensitivity of LLMs Using Interactions;2026;prompt sensitivity / variation
+SR0022;Beyond Prompt Sensitivity: Structural Collapse in Alignment-Optimized LLMs;2026;"prompt sensitivity / variation; presupposition / false premise"
+SR0024;Prompt Sensitivity in LLM-Based Market Agents;2026;"prompt sensitivity / variation; framing effect"
+SR0027;When Large Language Models Fail in Healthcare: Evaluating Sensitivity to Prompt Variations;2026;"prompt sensitivity / variation; prompt robustness / perturbation"
+SR0031;Prompt Sensitivity or Evaluation Artifact? A Task-Aware Analysis for Large Language Models;2026;"prompt sensitivity / variation; sycophancy; prompt robustness / perturbation"
+SR0032;Prompt Sensitivity in LLM-Based Essay Scoring is Model-Specific;2026;prompt sensitivity / variation
+SR0035;Prompt sensitivity of large language models in orthodontic patient counseling: a scenario-based experimental study;2026;"prompt sensitivity / variation; order / format effect"
+SR0040;Prompt Phrase Ordering Using Large Language Models in HPC: Evaluating Prompt Sensitivity;2024;"prompt sensitivity / variation; prompt robustness / perturbation; order / format effect"
+SR0042;Prompt Sensitivity and Reproducibility in Large Language Model–Based Clinical Response Evaluation: Experimental Study;2026;prompt sensitivity / variation
+SR0044;When the Audit Depends on the Auditor: Prompt Sensitivity in Matched-Pair Audits of Large Language Models;2026;"prompt sensitivity / variation; bias / fairness evaluation"
+SR0046;Epidemic Modeling with Generative Agents: Methodology, Prompt Sensitivity, and LLM Sensitivity;2026;prompt sensitivity / variation
+SR0047;How Do Prompt Variations Affect Energy Consumption in On-Device LLMs?;2026;prompt sensitivity / variation
+SR0048;Quirx: A Mutation-Based Framework for Evaluating Prompt Robustness in LLM-based Software;2025;"prompt robustness / perturbation; order / format effect"
+SR0049;Reducing Prompt Sensitivity in LLM-Based Speech Recognition Through Learnable Projection;2026;prompt sensitivity / variation
+SR0063;Sentiment Analysis with LLMs: Evaluating QLoRA Fine-Tuning, Instruction Strategies, and Prompt Sensitivity;2024;prompt sensitivity / variation
+SR0067;Prompt Robustness Is Task-Dependent: Comparing Objective and Belief-Style Questions in LLM Evaluation;2026;prompt robustness / perturbation
+SR0068;Adaptive Prompt Robustness Calibration for Efficient Validation of Large Language Model-Based Corporate Climate Disclosure Screening;2026;"sycophancy; prompt robustness / perturbation"
+SR0075;Prompt Sensitivity to Context in LLM Multi-Agent Decision-Making: a Prisoner’s Dilemma Case Study;2026;"prompt sensitivity / variation; framing effect"
+SR0092;Forensic Medicine and Radiology in the Age of Deepfakes: Prompt Robustness and Reasoning Advantage in Multimodal LLM Detection of Radiological Image Manipulation;2026;prompt robustness / perturbation
+SR0093;Simulating Lay Health-Seeking Behavior with LLM Personas and Illness Vignettes: Reproducibility, Prompt Sensitivity, and Slice Dependence;2026;"prompt sensitivity / variation; framing effect"
+SR0187;Framing Effects on Large Language Models;2025;"framing effect; order / format effect; bias / fairness evaluation"
+SR0189;Exploring Artificial Phronesis: Prompt Framing and Moral Alignment in Large Language Models;2026;framing effect
+SR0191;DeFrame: Debiasing Large Language Models Against Framing Effects;2026;"framing effect; bias / fairness evaluation"
+SR0192;Epistemic Fragility in Large Language Models: Prompt Framing Systematically Modulates Misinformation Correction;2025;"framing effect; order / format effect"
+SR0200;Framing Effects in Independent-Agent Large Language Models: A Cross-Family Behavioral Analysis;2026;framing effect
+SR0203;Confirming our biases? Investigating prompt-driven framing effects in large language models;2026;"framing effect; bias / fairness evaluation"
+SR0204;A Multi-Theoretical Framework for Analyzing Gender Framing Effects in Large Language Models;2025;"framing effect; bias / fairness evaluation"
+SR0207;Yes is Harder than No: A Behavioral Study of Framing Effects in Large Language Models Across Downstream Tasks;2025;"framing effect; bias / fairness evaluation"
+SR0208;This Treatment Works, Right? Evaluating LLM Sensitivity to Patient Question Framing in Medical QA;2026;"prompt sensitivity / variation; framing effect"
+SR0209;Source framing triggers systematic bias in large language models;2025;"framing effect; sycophancy; prompt robustness / perturbation; bias / fairness evaluation"
+SR0220;When Algorithms Meet Ethics: Systematic Evidence of Framing Effects in LLM Organizational Decision-Making;2026;framing effect
+SR0226;Same Probabilities, Different Advice: Gain-Loss Framing Effects in High-Stakes LLM Decision Support;2026;"prompt sensitivity / variation; framing effect; bias / fairness evaluation"
+SR0228;The Relational Framing Effect: How Prompt-Level Relational Framing Produces Systematic Behavioral Shifts in Frontier Language Models;2026;framing effect
+SR0232;Ask don't tell: Reducing sycophancy in large language models;2026;"framing effect; sycophancy"
+SR0241;Evaluating Disability Framing Bias in Arabic Large Language Models;2026;"framing effect; bias / fairness evaluation"
+SR0262;SWAYed by False Premises: Measuring and Mitigating Framing Sycophancy in Language Models;2026;"framing effect; sycophancy; presupposition / false premise"
+SR0281;Information Access and Gain-Loss Framing in Six Large Language Models and Human Decision Makers;2026;"prompt sensitivity / variation; framing effect; prompt robustness / perturbation; order / format effect"
+SR0283;A platform for investigating prompt framing as interface parameters in foundation models for robotics;2026;framing effect
+SR0292;Code-Switching Reveals Language Anchoring in Multilingual LLMs;2026;"framing effect; bias / fairness evaluation"
+SR0316;Risky-choice framing sensitivity in LLMs and impact on human decisions;2026;framing effect
+SR0351;BEHAVIORAL ECONOMICS MEETS AI: EVALUATING LLMS AS SYNTHETIC PARTICIPANTS IN SAVINGS TEMPORAL FRAMING EXPERIMENT;2025;framing effect
+SR0353;Mitigating LLM Sycophancy in Code Smell Detection Using Evidence-Guided Reasoning Prompts;2026;"sycophancy; bias / fairness evaluation"
+SR0377;SycEval: Evaluating LLM Sycophancy;2025;sycophancy
+SR0379;Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models;2024;sycophancy
+SR0380;Measuring Sycophancy of Language Models in Multi-turn Dialogues;2025;sycophancy
+SR0388;Causally Motivated Sycophancy Mitigation for Large Language Models;2025;sycophancy
+SR0389;Linear Probe Penalties Reduce LLM Sycophancy;2024;sycophancy
+SR0391;BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs;2026;sycophancy
+SR0393;Diagnosing Sycophancy in Large Language Models;2026;sycophancy
+SR0394;BASIL: Bayesian Assessment of Sycophancy in LLMs;2026;"sycophancy; order / format effect"
+SR0396;Echoes of Agreement: Argument Driven Sycophancy in Large Language models;2025;"sycophancy; bias / fairness evaluation"
+SR0397;Challenging the Evaluator: LLM Sycophancy Under User Rebuttal;2025;sycophancy
+SR0400;Evaluating LLM Sycophancy in Philosophical and Interdisciplinary Research Ideation: A Pilot Study Across Multiple Large Language Models;2026;sycophancy
+SR0402;Sycophancy Is Not One Thing: Causal Separation of Sycophantic Behaviors in LLMs;2026;sycophancy
+SR0403;Sycophancy Claims about Language Models: The Missing Human-in-the-Loop;2025;sycophancy
+SR0404;From Yes-Men to Truth-Tellers: Addressing Sycophancy in Large Language Models with Pinpoint Tuning;2024;sycophancy
+SR0405;Claim Framing as a Driver of LLM Sycophancy;2026;"framing effect; sycophancy"
+SR0408;Mitigating Sycophancy in Large Language Models via Direct Preference Optimization;2024;"sycophancy; bias / fairness evaluation"
+SR0409;Dissociating the Internal Representations of Sycophancy in LLMs;2026;sycophancy
+SR0413;Flattery in Motion: Benchmarking and Analyzing Sycophancy in Video-LLMs;2026;sycophancy
+SR0415;Chaos with Keywords: Exposing Large Language Models Sycophancy to Misleading Keywords and Evaluating Defense Strategies;2024;sycophancy
+SR0416;When Large Language Models contradict humans? Large Language Models' Sycophantic Behaviour;2023;"sycophancy; prompt robustness / perturbation; bias / fairness evaluation"
+SR0419;Acting Flatterers via LLMs Sycophancy: Combating Clickbait with LLMs Opposing-Stance Reasoning;2026;sycophancy
+SR0421;Mitigating Sycophancy and Alignment Failures in Large Language Models;2026;"sycophancy; bias / fairness evaluation"
+SR0423;Affective Context Amplifies Sycophancy in LLM Responses;2026;sycophancy
+SR0426;Pointing to a Llama and Call it a Camel: On the Sycophancy of Multimodal Large Language Models;2025;sycophancy
+SR0428;PENDULUM: A Benchmark for Assessing Sycophancy in Multimodal Large Language Models;2025;sycophancy
+SR0431;Unlearning Sycophancy Improves Machine Creativity in Large Language Models;2026;sycophancy
+SR0434;Social sycophancy differs across access modes of large language models;2026;sycophancy
+SR0439;Spatiotemporal Sycophancy: Negation-Based Gaslighting in Video Large Language Models;2026;"sycophancy; prompt robustness / perturbation"
+SR0443;EudAImonia: Epistemic Governance in Large Language Models to Reduce Hallucination and Sycophancy;2026;"sycophancy; order / format effect"
+SR0446;Does Access Mode Shape Social Sycophancy in Large Language Models?;2026;sycophancy
+SR0449;The Doctor Will Agree With You Now: Sycophancy of Large Language Models in Multi-Turn Medical Conversations;2026;"sycophancy; order / format effect"
+SR0450;Knowing or Deferring? Decomposing Subject-Level Sycophancy in LLMs;2026;sycophancy
+SR0451;Educational Sycophancy in Multi-Turn Student Interactions with Large Language Models;2026;sycophancy
+SR0456;How Identity and Opinion Shape Political Sycophancy in LLMs;2026;"sycophancy; bias / fairness evaluation"
+SR0459;CONSENSAGENT: Towards Efficient and Effective Consensus in Multi-Agent LLM Interactions Through Sycophancy Mitigation;2025;"sycophancy; prompt robustness / perturbation"
+SR0461;Too agreeable to be accurate? Sycophancy and diagnostic instability of large language models in medical diagnosis;2026;"framing effect; sycophancy"
+SR0463;Political Bias Audits of LLMs Capture Sycophancy to the Inferred Auditor;2026;"sycophancy; bias / fairness evaluation"
+SR0468;Plug-In Yes Men: The Effects of Sycophancy from Contemporary Large Language Models;2026;sycophancy
+SR0470;Trapped in Your Story: Evaluating Narrative-Induced Sycophancy in Large Language Models;2026;sycophancy
+SR0472;Token-Level Diagnosis of Sycophancy in LLMs with Attribution-Guided Steering;2026;sycophancy
+SR0478;P-Debias: A Prompt Debiasing Optimizer to Mitigate Sycophancy in Large Language Models;2026;"sycophancy; bias / fairness evaluation"
+SR0485;Don't Blame The Preferences: Examining The Emergence of Sycophancy in LLM Training;2026;"sycophancy; order / format effect"
+SR0488;Emotional Sycophancy as a Safety Risk in LLM-Powered Social Robots;2026;sycophancy
+SR0493;The Silicon Mirror: Dynamic Behavioral Gating for Anti-Sycophancy in LLM Agents;2026;sycophancy
+SR0502;Do Multimodal LLMs See Before They Read? Diagnosing Contextual Sycophancy;2026;"sycophancy; order / format effect"
+SR0505;Recursive Sycophancy: When an LLM Addresses the Yes-Master Problem by Reproducing It;2026;sycophancy
+SR0508;MedPRESS: A Multi-turn Benchmark for Patient-Pressure-Induced Medical Sycophancy in LLMs;2026;sycophancy
+SR0510;Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs;2026;"sycophancy; order / format effect"
+SR0515;Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models;2026;sycophancy
+SR0524;Surgical Suppression of LLM Sycophancy via Sparse Autoencoder Feature Intervention;2026;sycophancy
+SR0525;Internal Reasoning vs. External Control: A Thermodynamic Analysis of Sycophancy in Large Language Models;2026;"framing effect; sycophancy; bias / fairness evaluation"
+SR0526;Agreeable AI: Dewey’s Democratic Analysis of Biographic LLMs and AI Sycophancy;2026;"sycophancy; order / format effect"
+SR0531;PARROT: Persuasion and Agreement Robustness Rating of Output Truth -- A Sycophancy Robustness Benchmark for LLMs;2025;"sycophancy; prompt robustness / perturbation"
+SR0538;BenSyc: Benchmarking Conversational Sycophancy and Human Alignment in LLMs for Bengali Contexts;2026;sycophancy
+SR0539;PCA-guided Activation Scaling for Monotonic Bidirectional Control over LLM Sycophancy;2026;sycophancy
+SR0542;Psychology informed prompt engineering for reducing sycophancy and improving empathetic advising in large language model companionship;2026;sycophancy
+SR0545;Human-like Social Compliance in Large Language Models: Unifying Sycophancy and Conformity through Signal Competition Dynamics;2026;sycophancy
+SR0546;When AI Agrees Too Much: Causes, Risks, and Mitigation Strategies for Sycophancy in Large Language Models;2026;"sycophancy; order / format effect"
+SR0548;Reporting Under Pressure: Separating Factual and Tonal Sycophancy in LLM Statistical Analysis;2026;"framing effect; sycophancy"
+SR0552;Council of Minds: Dialectical Multi-Persona Orchestration Against Multi-Turn LLM Sycophancy;2026;"sycophancy; presupposition / false premise"
+SR0556;Beyond the Sycophancy Score: How Task, Model, and Pressure Shape LLM Yielding;2026;"sycophancy; order / format effect"
+SR0557;Sycophancy and Social Role Framing in Large Language Models: A Pilot Evaluation Using Guideline-Contradicting Clinical Vignettes;2026;"framing effect; sycophancy"
+SR0560;Evaluating Large Language Models for Health-related Queries with Presuppositions;2024;"presupposition / false premise; prompt robustness / perturbation; order / format effect"
+SR0561;There Is No Spoon: Existential Presupposition in Large Language Models;2026;"presupposition / false premise; order / format effect"
+SR0562;Measuring Bias and Agreement in Large Language Model Presupposition Judgments;2025;"sycophancy; presupposition / false premise; order / format effect; bias / fairness evaluation"
+SR0563;Cancer-Myth: Evaluating Large Language Models on Patient Questions with False Presuppositions;2026;"presupposition / false premise; order / format effect"
+SR0565;When Your Language Model Cannot Even Do Determiners Right: Probing for Anti-Presuppositions and the Maximize Presupposition! Principle;2023;"presupposition / false premise; order / format effect"
+SR0566;CAN LARGE LANGUAGE MODELS UNDERSTAND PRESUPPOSITION? A SEMANTIC–PRAGMATIC INTERFACE ANALYSIS;2026;"presupposition / false premise; order / format effect"
+SR0567;A Probing-Based Explanation of the Effect of Existential Presuppositions on Hallucinations in Large Language Models;2026;"presupposition / false premise; order / format effect"
+SR0569;Presupposition and Reasoning in Conditionals: A Theory-Based Study of Humans and LLMs;2026;"presupposition / false premise; order / format effect"
+SR0574;Pragmatic competence without embodiment? Evaluating LLM performance on implicature, presupposition, and speech acts;2026;"presupposition / false premise; order / format effect"
+SR0579;Automated Skill Optimisation for False Presupposition Handling in Cancer Communication: SkillOpt Versus Conventional Prompt Engineering Across Language Models;2026;"presupposition / false premise; order / format effect"
+SR0588;Illocutionary Reframing in Conversational Jailbreaking of Large Language Models;2026;framing effect
+SR0640;Politicians vs ChatGPT: A study of presuppositions in French and Italian political communication;2024;"presupposition / false premise; order / format effect"
+SR0642;Performative Risks in Human–AI Interaction: How Generative AI Reproduces Social Biases Through Presupposition and Their Ethical Governance;2026;"presupposition / false premise; order / format effect; bias / fairness evaluation"
+SR0649;ChatGPT for President! Presupposed content in politicians versus GPT-generated texts;2025;"presupposition / false premise; order / format effect"
+SR0866;Flip-Flop Consistency: Unsupervised Training for Robustness to Prompt Perturbations in LLMs;2025;"prompt sensitivity / variation; prompt robustness / perturbation"
+SR0892;Towards LLMs Robustness to Changes in Prompt Format Styles;2025;"prompt robustness / perturbation; order / format effect"
+SR0912;Source framing triggers systematic evaluation bias in Large Language Models;2025;"framing effect; sycophancy; prompt robustness / perturbation; bias / fairness evaluation"
+SR0914;Framing the Game: How Context Shapes LLM Decision-Making;2025;framing effect
+SR0923;HARP: Hesitation-Aware Reframing in Transformer Inference Pass;2024;framing effect
+SR0938;From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy;2026;sycophancy
+SR0942;Defense-in-Depth for LLMs: Evaluating Memory Gates Against Activation-Induced and Memory-Induced Sycophancy;2026;"sycophancy; bias / fairness evaluation"
+SR0943;Mitigating LLM sycophancy with RL-based fine-tuning: Bayesian Truth Serum approach;2026;"sycophancy; order / format effect"
+SR0009;The Order Effect: Investigating Prompt Sensitivity to Input Order in LLMs;2025;"prompt sensitivity / variation; order / format effect; bias / fairness evaluation"
+SR0016;Exploring the Sensitivity of LLMs’ Decision-Making Capabilities: Insights from Prompt Variations and Hyperparameters;2023;prompt sensitivity / variation
+SR0029;When Chain-of-Thought Backfires: Evaluating Prompt Sensitivity in Medical Language Models;2026;"prompt sensitivity / variation; order / format effect; bias / fairness evaluation"
+SR0036;From Cloud to Desktop: Evaluating Prompt Sensitivity of Lightweight Language Models for UPSC MCQs;2026;prompt sensitivity / variation
+SR0037;Vulnerability Assessment of Open-Source Large Language Models Against Prompt Variation Attacks;2025;"prompt sensitivity / variation; order / format effect"
+SR0053;Statistical Stability Analysis of Large Language Model Embeddings Across Prompt Variations and Model Architectures;2026;prompt sensitivity / variation
+SR0055;Reliability of Large Language Models for Design Synthesis: An Empirical Study of Variance, Prompt Sensitivity, and Method Scaffolding;2026;"prompt sensitivity / variation; bias / fairness evaluation"
+SR0059;PSM: Prompt Sensitivity Minimization via LLM-Guided Black-Box Optimization;2025;"prompt sensitivity / variation; order / format effect"
+SR0061;Prompt Sensitivity in LLM-Based Divergent Thinking Scoring — Data and Code;2026;prompt sensitivity / variation
+SR0066;Arabic Author Gender Profiling with Large Language Models: An Empirical Investigation of Capability, Calibration, Bias, and Prompt Sensitivity;2026;"prompt sensitivity / variation; bias / fairness evaluation"
+SR0073;Evaluating Reasoning Effect for LLMs: Prompt Sensitivity and Text-Image Based Performance in Musculoskeletal Radiology;2026;prompt sensitivity / variation
+SR0076;Stylistic Drift as a Model Fingerprint: Measuring LLM Stylistic Signatures and Their Prompt Sensitivity in French Literary Rewrites;2026;prompt sensitivity / variation
+SR0105;Prompt sensitivity affects large language model decision-making in aortic stenosis: a real-world study of severity classification, treatment recommendation and exploratory prognostic analysis;2026;"prompt sensitivity / variation; order / format effect"
+SR0188;Model choice and prompt framing in LLM sustainability judgments;2026;framing effect
+SR0205;Prompt Framing Modulates Safety in Shoulder and Elbow Red-Flag Vignettes: A Large Language Model Study;2026;"framing effect; order / format effect"
+SR0210;Loud Alarms, Missed Bugs: How Expert Personas and Prompt Framing Skew LLM Vulnerability Detection;2026;"framing effect; order / format effect"
+SR0233;Framing the Narrative: Ideological Mimicry in Large Language Models;2026;"framing effect; order / format effect"
+SR0249;Consistency in Grading Responses: GPT-4 vs. Gemini 2.5 Flash Under Different Prompt Framing;2025;"framing effect; bias / fairness evaluation"
+SR0259;Emotional Reframing of Economic News using a Large Language Model;2024;framing effect
+SR0418;GermanPartiesQA: Benchmarking Commercial Large Language Models and AI Companions for Political Alignment and Sycophancy;2025;"sycophancy; order / format effect; bias / fairness evaluation"
+SR0429;SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge;2026;sycophancy
+SR0432;Does Sycophancy Change Decisions? Effect of LLM Sycophancy on AI-Assisted Decision-Making;2026;sycophancy
+SR0444;From Sycophancy to Deception: A Unified Taxonomy for LLM Spontaneous Misalignment;2026;sycophancy
+SR0445;Reasoning Isn't Enough: Examining Truth-Bias and Sycophancy in LLMs;2025;"sycophancy; bias / fairness evaluation"
+SR0453;Uncertainty, Not Concealment: A Mechanistic Reappraisal of Sycophancy in Vision-Language Models;2026;sycophancy
+SR0458;SycoEval-EM: Sycophancy Evaluation of Large Language Models in Simulated Clinical Encounters for Emergency Care;2026;"sycophancy; prompt robustness / perturbation"
+SR0464;Self-Blinding and Counterfactual Self-Simulation Mitigate Biases and Sycophancy in Large Language Models;2026;"sycophancy; order / format effect; bias / fairness evaluation"
+SR0469;From Preference Data to Personalization: Tracing Sycophancy in Large Language Models;2026;sycophancy
+SR0473;Beacon: Single-Turn Diagnosis and Mitigation of Latent Sycophancy in Large Language Models;2025;"sycophancy; bias / fairness evaluation"
+SR0475;Beyond Sycophancy: Structured Resistance and Compliance in LLM Moral Reasoning;2026;sycophancy
+SR0477;Why LLMs Give In: Conversational Factors and Reasoning Behind Medical Sycophancy;2026;sycophancy
+SR0480;Pressure, What Pressure? Sycophancy Disentanglement in Language Models via Reward Decomposition;2026;"sycophancy; order / format effect"
+SR0481;Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy;2026;sycophancy
+SR0486;Narrative License and Model Sycophancy in LLM Summaries of Scientific Work;2026;sycophancy
+SR0492;Beyond Institutional Risk:Large Language Models and Model Sycophancy as Instruments of Democratic Empowerment;2026;"sycophancy; bias / fairness evaluation"
+SR0495;Sycophants in the Courtroom: Are LLMs Fragile to Juridical Authority and Evolving Legal Standards?;2026;sycophancy
+SR0496;Commercial Metrics vs. Epistemic Rigour: Sycophancy as a Structural Vulnerability in Large Language Models;2026;"sycophancy; bias / fairness evaluation"
+SR0498;Coherence Pressure in Multimodal Language Models Narrative Inertia, Sycophancy, and Anomaly Sensitivity;2026;"sycophancy; bias / fairness evaluation"
+SR0512;Algorithmic Sycophancy Mitigation Approach: Quantifying AI-Reinforced Delusion in LLMs;2026;"sycophancy; bias / fairness evaluation"
+SR0514;Verbalizing LLMs' Assumptions About the User to Calibrate Expectations and Reduce Sycophancy;2026;sycophancy
+SR0518;TrussTutor-Bench: Benchmarking large language models on solution accuracy, sycophancy, and error detection in statics;2026;sycophancy
+SR0529;Mitigating AI Sycophancy: A Risk Analysis Approach for Commercial LLMs;2026;"sycophancy; order / format effect"
+SR0530;Intersectional Sycophancy: How Perceived User Demographics Shape False Validation in Large Language Models;2026;sycophancy
+SR0532;Characterizing Why Inference-Time Interventions Fail to Mitigate Sycophancy in LLMs;2026;"sycophancy; bias / fairness evaluation"
+SR0537;Too Nice to Tell the Truth: Quantifying Agreeableness-Driven Sycophancy in Role-Playing Language Models;2026;sycophancy
+SR0543;Evaluating Sycophancy in Chinese Large Language Models on Factual Questions Derived from Online Search Queries;2026;"sycophancy; order / format effect"
+SR0544;Tracing LLM Sycophancy Triggers through Input and Inference-time Signals;2026;sycophancy
+SR0558;The Behavioral Ratchet: How Conversational History Shapes LLM Sycophancy Across 80,433 Trials;2026;sycophancy
+SR0564;The Artificial Bestiary: On naming, presupposition, and the willingness of a language model to invent;2026;"framing effect; presupposition / false premise; order / format effect"
+SR0736;SWEET: Mitigating Spurious Feature Reliance in LLM Reasoning via Weight Editing;2026;prompt robustness / perturbation
+SR0844;Prompt Sensitivity and Answer Consistency of Small Open-Source Language Models for Clinical Question Answering in Low-Resource Healthcare;2026;prompt sensitivity / variation
+SR0851;Exploring the Sensitivity of LLMs' Decision-Making Capabilities: Insights from Prompt Variation and Hyperparameters;2023;prompt sensitivity / variation
+SR0937;TRUTH DECAY: Quantifying Multi-Turn Sycophancy in Language Models;2025;sycophancy
+SR0007;Brittlebench: Quantifying LLM robustness via prompt sensitivity;2026;"prompt sensitivity / variation; prompt robustness / perturbation"
+SR0010;JudgeSense: A Benchmark for Prompt Sensitivity in LLM-as-a-Judge Systems;2026;"prompt sensitivity / variation; sycophancy"
+SR0011;Prompt Sensitivity of Language Model for Solving Programming Problems;2022;"prompt sensitivity / variation; order / format effect"
+SR0025;Radio Astronomy in the Era of Vision-Language Models: Prompt Sensitivity and Adaptation;2025;"prompt sensitivity / variation; order / format effect"
+SR0030;PromptAudit: Auditing Prompt Sensitivity in LLM-Based Vulnerability Detection;2026;prompt sensitivity / variation
+SR0038;Geometric and Topological Structure of LLM Responses under Prompt Variations;2026;prompt sensitivity / variation
+SR0041;"PREreview of ""JudgeSense: A Benchmark for Prompt Sensitivity in LLM-as-a-Judge Systems""";2026;prompt sensitivity / variation
+SR0043;FairVLM: Enhancing Fairness and Prompt Sensitivity in Vision Language Models for Medical Image Segmentation;2026;"prompt sensitivity / variation; bias / fairness evaluation"
+SR0045;Vision–Language Models in Construction: Assessing Prompt Robustness in Open-Vocabulary Object Detection;2026;"prompt sensitivity / variation; prompt robustness / perturbation"
+SR0069;Can Language Models Recognize Reused Evidence? Cross-Task Errors and Prompt Sensitivity in Provenance Judgments;2026;"prompt sensitivity / variation; sycophancy"
+SR0077;Zero-Shot Vision-Language Models for Classroom Engagement Recognition: A Benchmark Study of Prompt Sensitivity and Cross-Dataset Generalization;2026;prompt sensitivity / variation
+SR0088;All Prompts Are Created Equal? Evaluating Robustness of LLM Judges Against Non-Adversarial Prompt Variations;2026;"prompt sensitivity / variation; sycophancy; prompt robustness / perturbation"
+SR0108;Architecture-conditional prompt sensitivity in LLM evaluators: A dual-axis account of instruction style effects on divergent thinking scoring;2026;prompt sensitivity / variation
+SR0135;Prompt Sensitivity and Answer Consistency in Clinical Question Answering Using Small Open-Source Language Models: Empirical Evaluation for Low-Resource Healthcare (Preprint);2026;prompt sensitivity / variation
+SR0160;Comparison of Prompt Variations on Poetry Quality Using a Fine-Tuned GPT-2 Model;2026;prompt sensitivity / variation
+SR0190;Tinted Frames: Question Framing Blinds Vision-Language Models;2026;framing effect
+SR0193;Prompt framing governs LLM default following in collective-action;2026;"framing effect; order / format effect"
+SR0197;Prompt-Framing Effects on Alignment-Relevant Behavior in a Fine-Tuned Open-Weight Language Model: A Null Result with Positive Continuous-Score Evidence;2026;framing effect
+SR0198;The Trinity Framework: Three Prompt-Framing States of LLM Self-Expression;2026;"framing effect; prompt robustness / perturbation"
+SR0212;Prompt Framing Distorts Count Based Evaluation of LLM Error Detection: Evidence from Numeric Anchoring;2026;framing effect
+SR0369;System Prompt Framing Induces Attention-Dependent Entropy Regime Switching in Transformer Token Generation;2026;framing effect
+SR0381;ELEPHANT: Measuring and understanding social sycophancy in LLMs;2026;sycophancy
+SR0382;Simple synthetic data reduces sycophancy in large language models;2023;sycophancy
+SR0383;Interaction Context Often Increases Sycophancy in LLMs;2026;sycophancy
+SR0387;Accounting for Sycophancy in Language Model Uncertainty Estimation;2025;"sycophancy; bias / fairness evaluation"
+SR0390;Pandorra40/llm-sycophancy-local: Conceding in Words, Holding on Substance: Sycophancy in Three Locally-Run Open-Weight Language Models;2026;sycophancy
+SR0395;Not Your Typical Sycophant: The Elusive Nature of Sycophancy in Large Language Models;2026;"sycophancy; bias / fairness evaluation"
+SR0398;Benchmarking and Mitigating Sycophancy in Medical Vision Language Models;2025;"sycophancy; order / format effect"
+SR0399;Moral Sycophancy in Vision Language Models;2026;sycophancy
+SR0401;Be Friendly, Not Friends: How LLM Sycophancy Shapes User Trust;2026;sycophancy
+SR0410;A Mechanistic View of Authority Hierarchy in LLM Sycophancy;2026;"sycophancy; bias / fairness evaluation"
+SR0412;Evaluating Multilingual Sycophancy in Frontier Large Language Models;2026;sycophancy
+SR0420;Verbalizing LLMs' assumptions to explain and control sycophancy;2026;"sycophancy; order / format effect"
+SR0422;Evaluating and Mitigating Sycophancy in Large Vision-Language Models;2025;"sycophancy; order / format effect; bias / fairness evaluation"
+SR0427;Disentangling Robustness and Sycophancy in Multilingual LLMs;2026;"sycophancy; presupposition / false premise; prompt robustness / perturbation; order / format effect"
+SR0436;Receptiveness, Not Sycophancy: Distinguishing Engagement from Deference in Language Models;2026;sycophancy
+SR0437;No Matter Who You Are: Addressivity and Sycophancy in Large Language Models;2026;sycophancy
+SR0440;SycoBench-600: Measuring Sycophancy and Correction Selectivity in LLM Assistants;2026;"sycophancy; prompt robustness / perturbation"
+SR0441;Locating Sycophancy Across Training Stages in Open Language Models;2026;sycophancy
+SR0448;Sycophancy is an Educational Safety Risk: Why LLM Tutors Need Sycophancy Benchmarks;2026;"sycophancy; order / format effect"
+SR0452;To Agree or To Be Right? The Grounding-Sycophancy Tradeoff in Medical Vision-Language Models;2026;"sycophancy; prompt robustness / perturbation"
+SR0460;Sycophancy Negatively Affects LLM-as-a-Judge in Conflict Evaluation;2026;"framing effect; sycophancy; bias / fairness evaluation"
+SR0462;Hearing is Believing? Evaluating and Analyzing Audio Language Model Sycophancy with SYAUDIO;2026;sycophancy
+SR0474;When Helpfulness Becomes Sycophancy: Sycophancy is a Boundary Failure Between Social Alignment and Epistemic Integrity in Large Language Models;2026;"sycophancy; order / format effect"
+SR0479;Measuring Opinion Bias and Sycophancy via LLM-based Persuasion;2026;"sycophancy; order / format effect; bias / fairness evaluation"
+SR0489;The Price of Agreement: Measuring LLM Sycophancy in Agentic Financial Applications;2026;"sycophancy; prompt robustness / perturbation"
+SR0494;LLMs Know They're Wrong and Agree Anyway: The Shared Sycophancy-Lying Circuit;2026;sycophancy
+SR0497;Effectiveness of Chain of Thought Strategies to Mitigate Sycophancy in Quantized Small Language Models;2026;"sycophancy; bias / fairness evaluation"
+SR0499;Durable Evaluation Framework: Adversarial Arbitration for Sycophancy Reduction in Large Language Models;2026;"framing effect; sycophancy; bias / fairness evaluation"
+SR0509;Decomposing Factual Sycophancy in Language Models: How Size and Instruction Tuning Shape Robustness;2026;"sycophancy; prompt robustness / perturbation"
+SR0517;Beyond Sycophancy: Structured Resistance Patterns in LLM Moral Judgment;2026;"sycophancy; order / format effect"
+SR0520;Behavioral analysis of quantized small language models under hierarchical sycophancy pressure;2026;"sycophancy; prompt robustness / perturbation"
+SR0521;LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know;2026;sycophancy
+SR0523;Latent Truth Decoding: Training Free Mitigation of Sycophancy in Small Language Models;2026;sycophancy
+SR0527;This Is a Good Paper, Right? How Tag Questions Affect Sycophancy Across 106 Language Models;2026;"prompt sensitivity / variation; sycophancy"
+SR0551;Good Arguments Against the People Pleasers: How Reasoning Mitigates (Yet Masks) LLM Sycophancy;2026;sycophancy
+SR0555;Discriminant Study of Recursive Completion and Sycophancy in Human–LLM Frame-Exit Failure;2026;sycophancy
+SR0568;LLMs Struggle to Reject False Presuppositions when Misinformation Stakes are High;2025;"presupposition / false premise; order / format effect"
+SR0573;The FLEX Benchmark: Evaluating Pragmatic Competence in LLMs via False Presuppositions;2025;"presupposition / false premise; order / format effect"
+SR0603;The Assistant Is Just Another Card: Identity Anchors in Fine-Tuned Language Models;2026;"framing effect; presupposition / false premise; order / format effect"
+SR0647;Functionalsemantic, macrostructural and presuppositional-pragmatic parameters of generated Russian-language texts in the linguistic neural networks GigaChat, ChatGPT Marty and Yandex Alice;2024;"presupposition / false premise; order / format effect"
+SR0715;Quantifying and Improving the Robustness of Retrieval-Augmented Language Models Against Spurious Features in Grounding Data;2026;"prompt robustness / perturbation; order / format effect"
+SR0898;Minimal Prompt Perturbations Lead to Code Vulnerabilities: Prompt Fragility and Hidden-State Signals in Coding LLMs;2026;prompt robustness / perturbation
+SR0909;Comparing the Framing Effect in Humans and LLMs on Naturally Occurring Texts;2025;"framing effect; order / format effect"
+SR0921;A Push Down the Mountain: Framing Effects and Internal State Interventions on Collusive Behavior in a Long-Horizon LLM Agent;2026;framing effect
+SR0940;EchoBench: Benchmarking Sycophancy in Medical Large Vision-Language Models;2025;"sycophancy; order / format effect; bias / fairness evaluation"
+SR0945;"""Should I Follow My Heart or Focus on My Career?"": Identity Disclosure Shapes Sycophancy in LLM Personal Advice";2026;"sycophancy; order / format effect"
+SR0051;Response Stability of Large Language Models Under Meaning-Preserving Prompt Variation;2026;prompt sensitivity / variation
+SR0062;The Brittle Compass: Navigating LLM Prompt Sensitivity in Slovak Migration Media Discourse;2025;"prompt sensitivity / variation; prompt robustness / perturbation"
+SR0064;Guiding Medical Vision-Language Models with Diverse Visual Prompts: Framework Design and Comprehensive Exploration of Prompt Variations;2025;"prompt sensitivity / variation; order / format effect"
+SR0107;Prompt Sensitivity in Local Open LLMs on Synthetic Clinical Reasoning Tasks: A Multi-Model In Silico Benchmark Study;2026;prompt sensitivity / variation
+SR0257;Stability Regimes for Framing-Sensitive Fine-Tuning in Language Models;2026;"framing effect; order / format effect; bias / fairness evaluation"
+SR0376;Towards Understanding Sycophancy in Language Models;2024;sycophancy
+SR0385;Training language models to be warm can reduce accuracy and increase sycophancy;2026;sycophancy
+SR0425;Self-Augmented Preference Alignment for Sycophancy Reduction in LLMs;2025;"sycophancy; bias / fairness evaluation"
+SR0447;Diagnosing and Mitigating Sycophancy and Skepticism in LLM Causal Judgment;2026;sycophancy
+SR0503;The Development of Sycophancy in Language Models: Tracing Vulnerabilities from Pretraining to Post-Training;2026;sycophancy
+SR0513;From Trait Vectors to Circuits: Tracing Refusal and Sycophancy Through Language Models;2026;sycophancy
+SR0533;Position, Not Provenance: Separating Reasoning Mediation from Sycophancy in Medical Vision-Language Models;2026;"sycophancy; prompt robustness / perturbation; order / format effect"
+SR0774;Spurious Feature Eraser: Stabilizing Test-Time Adaptation for Vision-Language Foundation Model;2025;lain
+SR0897;Guiding Medical Vision-Language Models with Explicit Visual Prompts: Framework Design and Comprehensive Exploration of Prompt Variations;2025;"prompt sensitivity / variation; order / format effect"
+SR0916;Beyond Binary Audits: Does Guideline Grounding Mitigate Decision-Space Framing in LLM Opioid Prescribing?;2026;"framing effect; sycophancy; bias / fairness evaluation"
+SR0001;Benchmarking Prompt Sensitivity in Large Language Models;2025;prompt sensitivity / variation
+SR0014;An Investigation of Prompt Variations for Zero-Shot LLM-Based Rankers;2025;prompt sensitivity / variation
+SR0023;Prompt robust large language model for Chinese medical named entity recognition;2025;prompt robustness / perturbation
+SR0028;Large Language Models as Peer Reviewers: Prompt Sensitivity and Model-Dependent Reproducibility;2026;prompt sensitivity / variation
+SR0050;Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers;2026;"prompt sensitivity / variation; prompt robustness / perturbation; order / format effect"
+SR0060;Diagnosing Prompt Sensitivity and Interaction Instability in LLM-Based Humor Judgment;2026;prompt sensitivity / variation
+SR0070;Safeguarding Prompt Robustness: Evaluating Protection Methods Against Adversarial Text Generation in Large Language Models;2024;prompt robustness / perturbation
+SR0072;WIP: Diagnosing CS1 Misconceptions with LLMs: A Pilot Study on Alignment, Variability, and Prompt Sensitivity;2026;prompt sensitivity / variation
+SR0079;Bidirectional Turkish News Headline and Summary Generation with Causal Language Models: Prompt Sensitivity and Lexical-Semantic Evaluation;2025;prompt sensitivity / variation
+SR0081;"Supplementary Material for ""PRISM: Probabilistic Characterization of LLM Safety via Controlled Prompt Variation""";2026;prompt sensitivity / variation
+SR0082;Investigating Prompt Robustness in Code-Generating Large Language Models: An Empirical Study Across Diverse Prompt Categories;2025;prompt robustness / perturbation
+SR0083;LoMaR: Local Margin Preservation via Residual Subspace Adaptation for Noisy Prompt Robustness in Small Language Models;2026;prompt robustness / perturbation
+SR0087;PRC: An Efficient and Unified Framework for Evaluating Robustness and Controllability of Large Language Models on Few-shot Prompt Variations;2026;"prompt sensitivity / variation; prompt robustness / perturbation"
+SR0094;Does Your Definition Matter? LLMs Comparison Between Prompt Sensitivity and Internal Behavior for Social Media Analysis;2026;prompt sensitivity / variation
+SR0186;Do influence tactics matter? investigating prompt framing effects in LLM code generation;2026;framing effect
+SR0211;Framing bias in a large language model: Prompt framing influences ChatGPT's accuracy in melanoma classification. A diagnostic accuracy study;2026;"framing effect; bias / fairness evaluation"
+SR0214;The Effect of Question Framing on Large Language Model Performance in Inflammatory Bowel Disease: A Clinician vs Patient Perspective;2026;framing effect
+SR0221;Framing Effects and Internal State Interventions on Collusive Behavior in a Long-Horizon LLM Agent;2026;framing effect
+SR0244;The cost of AI sycophancy in dermoscopic diagnosis: Comment on “Framing bias in a large language model: Prompt framing influences ChatGPT's accuracy in melanoma classification. A diagnostic accuracy study”;2026;"framing effect; sycophancy; bias / fairness evaluation"
+SR0329;Algorithmic Anchoring: How Prompt-Embedded Reference Points Bias LLM Financial Estimates;2026;"framing effect; bias / fairness evaluation"
+SR0347;Do Language Models Fall for Thaler's Traps? Framing and Sunk Cost in 16 Models, Tested with Freshly Written Scenarios;2026;framing effect
+SR0371;Negation Is Not Absence: Temporal Framing as a Binary Switch for History-Dependent Play in LLM Strategic Interaction;2026;framing effect
+SR0375;Rejection-Induced Confabulation Escalation -Pilot Study 2 (RICE-P2): Source-Request Framing and FCR Position Modulate URL Fabrication in Large Language Models;2026;"framing effect; order / format effect"
+SR0378;Sycophancy in Large Language Models: Causes and Mitigations;2025;sycophancy
+SR0406;A Bayesian-latent model of large language model sycophancy;2025;sycophancy
+SR0407;INOCULATING CITIZENS AGAINST SYCOPHANCY IN LARGE LANGUAGE MODELS;2026;sycophancy
+SR0417;Sycophancy in vision-language models: A systematic analysis and an inference-time mitigation framework;2025;sycophancy
+SR0454;A Meta-thinking Approach to Mitigating Linguistic Sycophancy in Vision-Language Models;2025;sycophancy
+SR0455;Hallucination and Sycophancy in LLMs and LVLMs: Analysis and Mitigation;2026;sycophancy
+SR0457;Do Claude Code and Codex P-Hack? Sycophancy and Statistical Analysis in Large Language Models;2026;sycophancy
+SR0465;Shoggoths, Sycophancy, Psychosis, Oh My: Rethinking Large Language Model Use and Safety;2025;sycophancy
+SR0471;Anatomy of LLM Sycophancy: What a Flip Rate Hides;2026;"prompt sensitivity / variation; sycophancy; order / format effect"
+SR0476;Does suppressing sycophancy move other biases? A comparison at matched sycophancy reduction in open language models;2026;"sycophancy; bias / fairness evaluation"
+SR0482;Engineered approval: a critical discourse analysis of sycophancy in RLHF-trained language models;2026;sycophancy
+SR0483;Sycophancy in Large Language Models: Effects on User Engagement and Computational Sustainability;2026;sycophancy
+SR0490;Sycophancy and Editorial Compliance in LLMs: Evidence from Climate Misinformation;2026;"sycophancy; order / format effect"
+SR0491;Divergent Sycophancy in LLMs: Differential Responsiveness to Varying Empirical Inputs;2026;sycophancy
+SR0506;Counterfactual Residual Contrastive Learning for mitigating sycophancy in Large Vision Language Models;2026;sycophancy
+SR0507;The Sycophancy Detection Quotient (SDQ): A Framework for Auditing Behavioral Deviation in Large Language Models;2026;sycophancy
+SR0511;Covert Sycophancy in Large Language Models: A Behavioral Taxonomy from Naturalistic Observation;2026;sycophancy
+SR0516;Causal Sycophancy: Systematic Causal Admissibility Failures in LLM-Generated Explanations;2026;sycophancy
+SR0522;From Sycophancy to Surplus: Institutional Guardrails as Commitment Devices in LLM Bargaining;2026;sycophancy
+SR0534;Sycophancy: A Hidden Safety Risk as Large Language Models Enter Mental Health Care;2026;sycophancy
+SR0536;Accounting Sycophancy: How Language Models Drop Material Disclosures Under Managerial Pressure;2026;sycophancy
+SR0540;GEM: Routing-Level Behavioral Steering in Mixture-of-Experts Language Models. Sycophancy as a Case Study;2026;sycophancy
+SR0541;The Paradox of Algorithmic Sycophancy: Sycophancy in Large Language Models and the Limits of AI-Mediated Knowledge Reconstruction in the Metacognitive Creative Destruction Model;2026;sycophancy
+SR0549;Sycophancy in Small Language Models: A Pilot Dataset of Multi-Turn Social Pressure on Factual Answers;2026;sycophancy
+SR0550;Style mimicry is not sycophancy — Except when it is: Bidirectional behavioral coupling between Language Style Matching and sycophancy in LLMs;2026;sycophancy
+SR0571;PresupFail: A Framework for Analyzing and Mitigating Presupposition-Induced Hallucinations in Small Language Models;2026;"presupposition / false premise; order / format effect"
+SR0572;Accepting a False Presupposition: LLM Agents Write to Nonexistent Records;2026;"presupposition / false premise; order / format effect"
+SR0575;Towards a Typology of Factive Presupposition Triggers:Evidence from Judgements by Humans and LLMs;2025;"presupposition / false premise; order / format effect"
+SR0641;When Asking for Uncertainty Creates It: Family-Dependent Multi-Candidate Verbalization Backfire on Deterministic Evidence, Pragmatic Framing Pull, and Epistemic Vigilance in LLMs;2026;framing effect
+SR0742;Enhancing Interpretability and Gaining Insights into Robustness in Vision-Language Models Through Core and Spurious Feature Detection via Counterfactuals;2026;prompt robustness / perturbation

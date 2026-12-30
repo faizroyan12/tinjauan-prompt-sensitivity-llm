@@ -1,8 +1,17 @@
-ALUR PENYARINGAN AWAL (otomatis, belum diverifikasi manusia)
+ALUR PENYARINGAN (otomatis; verifikasi manusia belum dilakukan)
 Rekaman teridentifikasi: OpenAlex 841 + arXiv 426 = 1267
-Duplikat (id/judul sama) dihapus: 285
-Rekaman unik disaring judul-abstrak: 982  (OpenAlex 787, arXiv 195)
+Duplikat (id/judul sama) dihapus: 285 -> 982 rekaman unik
+
+Keputusan awal (kata kunci):
   inklusi_awal : 862
   mungkin      : 112
   eksklusi_awal: 8
-Langkah berikut: verifikasi manusia atas kolom verifikasi_manusia (y/t) pada screening_judul_abstrak.csv
+
+Prioritas shortlist (saran untuk verifikasi manual):
+  A (kandidat terkuat) : 339
+  B (judul manipulasi) : 42
+  C (abstrak saja)     : 525
+  D (eksklusi otomatis): 76  (review/survey, dataset/software, luar cakupan)
+
+Langkah berikut: penilai memverifikasi shortlist_prioritasA.csv (isi verifikasi_manusia = y/t),
+lalu lanjut ke prioritas B/C bila perlu.

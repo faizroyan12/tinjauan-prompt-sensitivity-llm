@@ -1,0 +1,22 @@
+Shortlist prioritas A: 339 rekaman
+
+Tema (satu rekaman bisa >1 tema):
+  sycophancy: 187
+  order / format effect: 82
+  prompt sensitivity / variation: 81
+  framing effect: 73
+  bias / fairness evaluation: 60
+  prompt robustness / perturbation: 45
+  presupposition / false premise: 27
+  lain: 1
+
+Tahun:
+  2022: 1
+  2023: 5
+  2024: 17
+  2025: 64
+  2026: 252
+
+Bahasa / konteks:
+  multilingual/low-resource: 8
+  menyebut Indonesia/bahasa Indonesia: 1

@@ -56,6 +56,29 @@ Catatan eksekusi OpenAlex: parameter `search` (fulltext) menghasilkan hit terlal
 3. Teks lengkap dinilai dengan kriteria PCC.
 4. Alur dilaporkan dalam diagram PRISMA-ScR (`prisma_scR_checklist.md`).
 
+### 6.1 Hasil penyaringan otomatis sejauh ini (30 Des 2026)
+
+| Tahap | Jumlah |
+|---|---|
+| Rekaman teridentifikasi (OpenAlex 841 + arXiv 426) | 1.267 |
+| Duplikat dihapus (id/judul sama) | 285 |
+| **Rekaman unik disaring judul–abstrak** | **982** |
+| Keputusan awal: `inklusi_awal` / `mungkin` / `eksklusi_awal` | 862 / 112 / 8 |
+| Prioritas A — judul memuat istilah manipulasi prompt **dan** istilah LLM, bukan review/survey, bukan dataset/software/registrasi | **339** |
+| Prioritas B — judul memuat istilah manipulasi prompt (LLM di abstrak) | 42 |
+| Prioritas C — relevan hanya menurut abstrak | 525 |
+| Prioritas D — eksklusi otomatis (review/survey, dataset/software, di luar cakupan) | 76 |
+
+Semua angka di atas adalah **saran otomatis berbasis kata kunci**; belum ada verifikasi
+manusia. Shortlist prioritas A: `data/screening/shortlist_prioritasA.csv` (daftar 40 teratas:
+`shortlist_prioritasA.md`).
+
+**Ringkasan tema shortlist prioritas A (N = 339):** sycophancy 187; order/format effect 82;
+prompt sensitivity/variation 81; framing effect 73; bias/fairness 60; prompt robustness/
+perturbation 45; presupposition/false premise 27. Tahun: 2022 (1), 2023 (5), 2024 (17),
+2025 (64), 2026 (252). Hanya **1** rekaman menyebut Indonesia — dan itu pun tentang puisi GPT-2,
+bukan evaluasi framing. Ini menguatkan celah penelitian berbahasa Indonesia (RQ4).
+
 ## 7. Ekstraksi Data
 
 Matriks ekstraksi (`data/extraction/matriks_ekstraksi.csv`): penulis/tahun, venue, model, bahasa, domain tugas, jenis manipulasi prompt, jumlah prompt, ukuran efek, temuan utama, keterbatasan, relevansi untuk konteks Indonesia.
@@ -75,8 +98,10 @@ Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jen
 - [x] Folder dan kerangka protokol dibuat
 - [x] String pencarian per database (`search_strategy.md`)
 - [x] Pencarian OpenAlex dan arXiv dijalankan; hasil + log tersimpan
+- [x] Deduplikasi otomatis (285 duplikat) + penyaringan awal (982 unik)
+- [x] Shortlist prioritas A untuk verifikasi penilai (339 kandidat) + ringkasan tema/bahasa
 - [ ] Jalankan pencarian manual: Scopus, Web of Science, ACL Anthology, Google Scholar, Garuda/Sinta
-- [ ] Deduplikasi dan penyaringan judul–abstrak
+- [ ] Verifikasi manusia atas shortlist (isi `verifikasi_manusia` di `data/screening/screening_judul_abstrak.csv`)
 - [ ] Seleksi teks lengkap
 - [ ] Ekstraksi data
 - [ ] Sintesis dan penulisan naskah

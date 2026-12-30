@@ -23,17 +23,20 @@ Metode mengikuti PRISMA-ScR (Tricco dkk., 2018).
 | `data/search/openalex_20261230.csv` | 841 baris (832 unik) untuk penyaringan |
 | `data/search/arxiv_20261230.csv` | 426 baris (405 unik) |
 | `data/search/log_pencarian.csv` | log semua pencarian |
-| `data/screening/` | (kosong) keputusan penyaringan |
+| `data/screening/` | hasil deduplikasi + penyaringan awal + shortlist prioritas A |
 | `data/extraction/matriks_ekstraksi.csv` | templat matriks ekstraksi (header saja) |
 | `scripts/search_openalex.py` | pencarian OpenAlex (API publik) |
 | `scripts/search_arxiv.py` | pencarian arXiv (API publik) |
+| `scripts/screen_title_abstract.py` | deduplikasi + penyaringan awal otomatis |
+| `scripts/shortlist.py` | shortlist prioritas A/B/C/D |
+| `scripts/analyze_shortlist.py` | ringkasan tema, tahun, bahasa dari shortlist |
 | `manuscript/` | (kosong) naskah jurnal |
 | `LICENSE` | CC BY 4.0 |
 
 ## Status
 
-Sudah: protokol, string pencarian, pencarian otomatis OpenAlex & arXiv, deduplikasi + penyaringan awal otomatis (`data/screening/`).
-Belum: Scopus/WoS/ACL Anthology/Google Scholar/Garuda (manual), verifikasi manusia atas penyaringan, seleksi teks lengkap,
+Sudah: protokol, string pencarian, pencarian otomatis OpenAlex & arXiv, deduplikasi + penyaringan awal otomatis, shortlist prioritas A (339 kandidat) + ringkasan tema (`data/screening/`).
+Belum: Scopus/WoS/ACL Anthology/Google Scholar/Garuda (manual), verifikasi manusia atas shortlist, seleksi teks lengkap,
 ekstraksi, sintesis, naskah.
 
 ## Karya Terkait
