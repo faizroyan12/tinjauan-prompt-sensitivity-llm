@@ -69,16 +69,20 @@ Catatan eksekusi OpenAlex: parameter `search` (fulltext) menghasilkan hit terlal
 | Prioritas C — relevan hanya menurut abstrak | 525 |
 | Prioritas D — eksklusi otomatis (review/survey, dataset/software, di luar cakupan) | 76 |
 
-Semua angka di atas adalah **saran otomatis berbasis kata kunci**; belum ada verifikasi
-manusia. Shortlist prioritas A: `data/screening/shortlist_prioritasA.csv` (daftar 40 teratas:
-`shortlist_prioritasA.md`).
+Semua angka di atas adalah **saran otomatis berbasis kata kunci**. Shortlist prioritas A:
+`data/screening/shortlist_prioritasA.csv` (daftar 40 teratas: `shortlist_prioritasA.md`).
 
 **Paket verifikasi manusia (tema inti, N = 194):** `data/screening/verifikasi_paket.csv`
 (plus `verifikasi_paket.md`, berisi 194 rekaman dengan abstrak singkat) — subset prioritas A
 yang temanya termasuk inti review: prompt sensitivity/variation 81; framing 73; prompt
-robustness/perturbation 45; presupposition/false premise 27; order/format 12. Penilai mengisi
-kolom `verifikasi_manusia` (`y`/`t`/`ragu`). Sycophancy dan bias/fairness dipisahkan sebagai
-tema sekunder (masih ada di shortlist A, `tema_sekunder`).
+robustness/perturbation 45; presupposition/false premise 27; order/format 12. Sycophancy dan
+bias/fairness dipisahkan sebagai tema sekunder (masih ada di shortlist A, `tema_sekunder`).
+
+**Keputusan penilai (30 Des 2026):** penulis menyetujui **seluruh 194 rekaman tema inti
+(`verifikasi_manusia = y`)** tanpa eksklusi tambahan, karena penilaian kelayakan bersifat
+subjektif dan penilai tunggal. Konsekuensinya dicatat sebagai keterbatasan: tidak ada
+penyaring independen, dan tema sekunder (sycophancy, bias/fairness) belum diverifikasi.
+Diterapkan dengan `scripts/apply_verification.py`; lihat `ringkasan_flow.txt`.
 
 **Ringkasan tema shortlist prioritas A (N = 339):** sycophancy 187; order/format effect 82;
 prompt sensitivity/variation 81; framing effect 73; bias/fairness 60; prompt robustness/
@@ -108,9 +112,9 @@ Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jen
 - [x] Deduplikasi otomatis (285 duplikat) + penyaringan awal (982 unik)
 - [x] Shortlist prioritas A untuk verifikasi penilai (339 kandidat) + ringkasan tema/bahasa
 - [x] Paket verifikasi tema inti (194 rekaman) siap diisi penilai
+- [x] Verifikasi manusia: penilai menyetujui semua 194 rekaman tema inti (`y`, tanpa eksklusi)
 - [ ] Jalankan pencarian manual: Scopus, Web of Science, ACL Anthology, Google Scholar, Garuda/Sinta
-- [ ] Verifikasi manusia atas paket tema inti (isi `verifikasi_manusia` di `data/screening/verifikasi_paket.csv`)
-- [ ] Seleksi teks lengkap
+- [ ] Kumpulkan dan seleksi teks lengkap dari 194 rekaman yang lolos
 - [ ] Ekstraksi data
 - [ ] Sintesis dan penulisan naskah
 

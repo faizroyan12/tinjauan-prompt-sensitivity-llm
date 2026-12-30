@@ -15,3 +15,5 @@ Prioritas shortlist (saran untuk verifikasi manual):
 
 Langkah berikut: penilai memverifikasi shortlist_prioritasA.csv (isi verifikasi_manusia = y/t),
 lalu lanjut ke prioritas B/C bila perlu.
+Verifikasi manusia paket tema inti (penilai tunggal): 194 rekaman -> y
+Lolos verifikasi judul-abstrak -> seleksi teks lengkap: 194 rekaman
