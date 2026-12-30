@@ -1,0 +1,12 @@
+﻿tanggal;database;query_id;string;filter;jumlah_hit;berkas;catatan
+2026-12-30;OpenAlex;q1_prompt_sensitivity;"(""prompt sensitivity"" OR ""prompt variation"" OR ""prompt robustness"") AND (""language model"" OR ""language models"" OR LLM OR LLMs OR GPT)";from_publication_date:2017-01-01;905;openalex_20261230.json;diambil 200 teratas
+2026-12-30;OpenAlex;q2_framing_effect;"(""framing effect"" OR ""framing effects"" OR ""question framing"" OR ""prompt framing"") AND (""language model"" OR ""language models"" OR LLM OR LLMs OR GPT)";from_publication_date:2017-01-01;350;openalex_20261230.json;diambil 200 teratas
+2026-12-30;OpenAlex;q3_sycophancy;"sycophancy AND (""language model"" OR ""language models"" OR LLM OR LLMs)";from_publication_date:2017-01-01;1339;openalex_20261230.json;diambil 200 teratas
+2026-12-30;OpenAlex;q4_presupposition;"presupposition AND (""language model"" OR ""language models"" OR LLM OR LLMs)";from_publication_date:2017-01-01;163;openalex_20261230.json;diambil 163 teratas
+2026-12-30;OpenAlex;q5_spurious_features;"""spurious features"" AND (prompt OR ""language model"" OR LLM)";from_publication_date:2017-01-01;78;openalex_20261230.json;diambil 78 teratas
+2026-12-30;arXiv;q1_prompt_sensitivity;"all:""prompt sensitivity"" AND (all:""language model"" OR all:LLM OR all:GPT)";semua tahun (disaring 2017+ saat screening);168;arxiv_20261230.csv;diambil 100 teratas
+2026-12-30;arXiv;q2_prompt_variation;"all:""prompt variation"" AND (all:""language model"" OR all:LLM)";semua tahun (disaring 2017+ saat screening);153;arxiv_20261230.csv;diambil 100 teratas
+2026-12-30;arXiv;q3_framing_effect;"all:""framing effect"" AND (all:""language model"" OR all:LLM OR all:GPT)";semua tahun (disaring 2017+ saat screening);53;arxiv_20261230.csv;diambil 53 teratas
+2026-12-30;arXiv;q4_sycophancy;"all:sycophancy AND (all:""language model"" OR all:LLM)";semua tahun (disaring 2017+ saat screening);439;arxiv_20261230.csv;diambil 100 teratas
+2026-12-30;arXiv;q5_presupposition;"all:presupposition AND (all:""language model"" OR all:LLM)";semua tahun (disaring 2017+ saat screening);42;arxiv_20261230.csv;diambil 42 teratas
+2026-12-30;arXiv;q6_prompt_robustness;"all:""prompt robustness"" AND (all:LLM OR all:""language model"")";semua tahun (disaring 2017+ saat screening);31;arxiv_20261230.csv;diambil 31 teratas

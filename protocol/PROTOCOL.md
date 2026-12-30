@@ -1,6 +1,6 @@
-# Scoping Review — Sensitivitas Prompt dan Framing Effect pada Model Bahasa Besar
+# Protokol — Scoping Review Sensitivitas Prompt & Framing Effect pada LLM
 
-**Status:** protokol dalam penyusunan — **belum ada pencarian literatur yang dijalankan**.
+**Status:** protokol v0.2 — **pencarian awal sudah dijalankan** (30 Des 2026, OpenAlex + arXiv); database lain dan penyaringan belum.
 **Penulis:** Faiz Royan Hibatulloh — Independent Researcher
 **Target:** publikasi jurnal (artikel *review*)
 **Metode:** *scoping review* mengikuti PRISMA-ScR (Tricco dkk., 2018) dan kerangka JBI (Peters dkk., 2020)
@@ -10,72 +10,74 @@
 ## 1. Judul Kerja
 
 *"Sensitivitas prompt dan framing effect pada model bahasa besar: sebuah scoping review"*
-(versi Inggris untuk jurnal: *"Prompt sensitivity and framing effects in large language models: a scoping review"*)
+(versi Inggris: *"Prompt sensitivity and framing effects in large language models: a scoping review"*)
 
 ## 2. Latar Belakang Singkat
 
-Studi 1 (*Netralitas yang Dipertanyakan*, Hibatulloh, 2026) menemukan bahwa variasi kecil pada framing prompt berhubungan dengan pergeseran perspektif respons dua model berbahasa Indonesia. Temuan itu berdiri di atas literatur yang tersebar: *prompt sensitivity* (Sclar dkk., 2024; Mizrahi dkk., 2024), variabilitas opini model (Röttger dkk., 2024), *sycophancy* (Sharma dkk., 2024), dan *framing effect* klasik (Tversky & Kahneman, 1981). Literatur ini tumbuh cepat, tersebar di banyak venue, dan jarang dipetakan secara sistematis — terutama yang menyangkut bahasa non-Inggris seperti bahasa Indonesia.
-
-Scoping review ini memetakan: (a) bagaimana studi-studi tersebut mendefinisikan dan mengukur sensitivitas prompt/framing; (b) model, bahasa, dan tugas yang diuji; (c) temuan utama dan ukuran efeknya; serta (d) celah penelitian, khususnya untuk bahasa Indonesia.
+Studi 1 (*Netralitas yang Dipertanyakan*, Hibatulloh, 2026) menemukan bahwa variasi kecil pada framing prompt berhubungan dengan pergeseran perspektif respons dua model berbahasa Indonesia. Temuan itu berdiri di atas literatur yang tersebar: *prompt sensitivity* (Sclar dkk., 2024; Mizrahi dkk., 2024), variabilitas opini model (Röttger dkk., 2024), *sycophancy* (Sharma dkk., 2024), dan *framing effect* klasik (Tversky & Kahneman, 1981). Scoping review ini memetakan definisi, operasionalisasi, model/bahasa/tugas, temuan, dan celah penelitian — terutama untuk bahasa Indonesia.
 
 ## 3. Pertanyaan Review
 
 1. Bagaimana *prompt sensitivity* dan *framing effect* pada LLM didefinisikan dan dioperasionalkan dalam literatur?
 2. Model, bahasa, domain tugas, dan desain eksperimen apa yang paling sering digunakan?
-3. Apa temuan utama tentang arah dan besar efek framing/sensitivitas prompt, serta faktor apa yang memoderasinya?
+3. Apa temuan utama tentang arah dan besar efek framing/sensitivitas prompt, serta faktor yang memoderasinya?
 4. Apa celah penelitian yang tersisa, khususnya untuk bahasa dan konteks Indonesia?
 
-## 4. Kriteria Inklusi (PCC — Population, Concept, Context)
+## 4. Kriteria Inklusi (PCC)
 
 | Unsur | Kriteria |
 |---|---|
 | **Population** | Model bahasa besar (LLM) generatif — tertutup maupun terbuka |
 | **Concept** | Sensitivitas terhadap variasi prompt: framing, urutan/format, fitur semu, presuposisi, *sycophancy*, variabilitas opini |
-| **Context** | Studi empiris primer; semua bahasa; semua tahun (database: 2017–sekarang); artikel jurnal, prosiding, preprint |
-| **Eksklusi** | Review, opini, studi non-LLM (mis. model klasik/word embedding), studi murni manusia tanpa model, artikel tanpa metode yang dapat diekstraksi |
+| **Context** | Studi empiris primer; semua bahasa; 2017–2026; artikel jurnal, prosiding, preprint |
+| **Eksklusi** | Review, opini, studi non-LLM, tanpa metode yang dapat diekstraksi |
 | **Bahasa** | Inggris dan Indonesia |
 
-## 5. Strategi Pencarian (rencana)
+## 5. Strategi Pencarian
 
-- **Database:** Scopus, Web of Science, Google Scholar (100 teratas), arXiv, ACL Anthology, OpenAlex.
-- **Kata kunci inti:** ("prompt sensitivity" OR "prompt sensitivity" OR "framing effect" OR "prompt variation" OR sycophancy OR "prompt robustness") AND ("large language model" OR LLM OR GPT OR ChatGPT).
-- **Grey literature:** preprint (arXiv, SSRN), makalah konferensi (ACL, EMNLP, NAACL), repositori Indonesia (Garuda, Sinta).
-- **Manajemen:** hasil ekspor ke `data/search/`; deduplikasi; penyaringan di `data/screening/`.
-- **Periode:** 2017 (Transformer) – 2026.
-- **Pencarian ulang:** satu kali sebelum penulisan akhir, dicatat tanggalnya.
+Rincian string per database ada di `search_strategy.md`. Ringkas:
+
+| Database | Status (30 Des 2026) | Hasil |
+|---|---|---|
+| OpenAlex (API, otomatis) | **sudah dijalankan** | 841 baris, 832 unik (`data/search/openalex_20261230.*`) |
+| arXiv (API, otomatis) | **sudah dijalankan** | 426 baris, 405 unik (`data/search/arxiv_20261230.csv`) |
+| Scopus, Web of Science, ACL Anthology, Google Scholar, Garuda/Sinta | manual, belum | — |
+
+Catatan eksekusi OpenAlex: parameter `search` (fulltext) menghasilkan hit terlalu luas
+(>100 rb) dan tidak relevan; query final memakai filter `title_and_abstract.search` dengan
+`from_publication_date:2017-01-01`. Query arXiv memakai field `all:`.
 
 ## 6. Proses Seleksi
 
 1. Deduplikasi (Zotero/EndNote atau skrip).
-2. Penyaringan judul–abstrak oleh dua penilai independen (bila tersedia) atau satu penilai + verifikasi silang.
+2. Penyaringan judul–abstrak (dua penilai independen bila tersedia; jika tidak, satu penilai + verifikasi silang).
 3. Teks lengkap dinilai dengan kriteria PCC.
-4. Alur dilaporkan dalam diagram PRISMA-ScR (`protocol/prisma_scR_checklist.md`).
+4. Alur dilaporkan dalam diagram PRISMA-ScR (`prisma_scR_checklist.md`).
 
 ## 7. Ekstraksi Data
 
-Matriks ekstraksi (`data/extraction/matriks_ekstraksi.csv`) memuat: penulis/tahun, venue, model, bahasa, domain tugas, jenis manipulasi prompt, ukuran sampel prompt, ukuran efek/statistik, temuan utama, keterbatasan, relevansi untuk konteks Indonesia.
+Matriks ekstraksi (`data/extraction/matriks_ekstraksi.csv`): penulis/tahun, venue, model, bahasa, domain tugas, jenis manipulasi prompt, jumlah prompt, ukuran efek, temuan utama, keterbatasan, relevansi untuk konteks Indonesia.
 
 ## 8. Sintesis
 
-Sintesis naratif + tabulasi (bukan meta-analisis, karena heterogenitas desain). Pengelompokan berdasarkan jenis manipulasi (framing, format, urutan, presuposisi, sycophancy), bahasa, dan jenis model. Peta celah penelitian disajikan di bagian diskusi.
+Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jenis manipulasi, bahasa, dan jenis model. Peta celah penelitian disajikan di bagian diskusi.
 
 ## 9. Rencana Pelaporan
 
-- Checklist PRISMA-ScR (`protocol/prisma_scR_checklist.md`).
-- Diagram alur PRISMA (dibuat dengan `scripts/` atau template).
-- Naskah di `manuscript/` mengikuti struktur jurnal: Pendahuluan, Metode, Hasil, Diskusi, Kesimpulan.
+- Checklist PRISMA-ScR (`prisma_scR_checklist.md`).
+- Diagram alur PRISMA.
+- Naskah di `manuscript/`: Pendahuluan, Metode, Hasil, Diskusi, Kesimpulan.
 
 ## 10. Status dan Langkah Berikutnya
 
 - [x] Folder dan kerangka protokol dibuat
-- [ ] Finalisasi kata kunci dan string pencarian per database
-- [ ] Jalankan pencarian; simpan ekspor ke `data/search/`
+- [x] String pencarian per database (`search_strategy.md`)
+- [x] Pencarian OpenAlex dan arXiv dijalankan; hasil + log tersimpan
+- [ ] Jalankan pencarian manual: Scopus, Web of Science, ACL Anthology, Google Scholar, Garuda/Sinta
 - [ ] Deduplikasi dan penyaringan judul–abstrak
 - [ ] Seleksi teks lengkap
 - [ ] Ekstraksi data
 - [ ] Sintesis dan penulisan naskah
-
-> **Catatan:** semua bagian di atas adalah *rencana*; belum ada pencarian yang dijalankan dan belum ada data literatur yang dikumpulkan.
 
 ## 11. Referensi Kunci
 

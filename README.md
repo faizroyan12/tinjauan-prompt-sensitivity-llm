@@ -2,30 +2,36 @@
 
 **Penulis:** Faiz Royan Hibatulloh — Independent Researcher
 **Target:** artikel review untuk publikasi jurnal
-**Status:** kerangka protokol siap; **pencarian literatur belum dijalankan**
+**Status:** pencarian awal OpenAlex + arXiv sudah dijalankan (30 Des 2026); database lain & penyaringan belum
 
 ## Ringkasan
 
 Scoping review ini memetakan literatur tentang *prompt sensitivity* dan *framing effect*
-pada model bahasa besar (LLM): bagaimana konsep itu didefinisikan dan diukur, model/bahasa/
-tugas apa yang diuji, temuan utamanya, dan celah penelitian — terutama untuk bahasa Indonesia.
+pada model bahasa besar (LLM): definisi dan pengukuran, model/bahasa/tugas yang diuji,
+temuan utama, dan celah penelitian — terutama untuk bahasa Indonesia.
 Metode mengikuti PRISMA-ScR (Tricco dkk., 2018).
 
 ## Isi Repositori
 
 | Berkas | Keterangan |
 |---|---|
-| `protocol/PROTOCOL.md` | protokol lengkap: latar, pertanyaan review, PCC, strategi pencarian, seleksi, ekstraksi, sintesis |
+| `protocol/PROTOCOL.md` | protokol lengkap |
+| `protocol/search_strategy.md` | string pencarian final per database |
 | `protocol/prisma_scR_checklist.md` | checklist PRISMA-ScR 21 item (belum dicentang) |
 | `protocol/ringkasan_protokol.md` | ringkasan satu halaman |
-| `data/search/` | (kosong) ekspor hasil pencarian per database |
-| `data/screening/` | (kosong) keputusan penyaringan judul–abstrak dan teks lengkap |
-| `data/extraction/matriks_ekstraksi.csv` | templat matriks ekstraksi data (header saja) |
+| `data/search/openalex_20261230.json` | hasil mentah OpenAlex (5 query) |
+| `data/search/openalex_20261230.csv` | 841 baris (832 unik) untuk penyaringan |
+| `data/search/arxiv_20261230.csv` | 426 baris (405 unik) |
+| `data/search/log_pencarian.csv` | log semua pencarian |
+| `data/screening/` | (kosong) keputusan penyaringan |
+| `data/extraction/matriks_ekstraksi.csv` | templat matriks ekstraksi (header saja) |
+| `scripts/search_openalex.py` | pencarian OpenAlex (API publik) |
+| `scripts/search_arxiv.py` | pencarian arXiv (API publik) |
 | `manuscript/` | (kosong) naskah jurnal |
-| `scripts/` | (kosong) skrip deduplikasi/PRISMA/diagram |
 | `LICENSE` | CC BY 4.0 |
 
 ## Status
 
-Belum ada pencarian, seleksi, ekstraksi, atau data literatur. Lihat bagian "Status dan
-Langkah Berikutnya" di `protocol/PROTOCOL.md`.
+Sudah: protokol, string pencarian, pencarian otomatis OpenAlex & arXiv.
+Belum: Scopus/WoS/ACL Anthology/Google Scholar/Garuda (manual), deduplikasi, penyaringan,
+ekstraksi, sintesis, naskah.
