@@ -1,0 +1,12 @@
+# Buku rujukan pihak ketiga (Budi Rahardjo, 2026) — tidak diikutsertakan dalam repo
+tentang-AI.pdf
+
+# Berkas sementara / pratinjau
+data/_prev_*.png
+*.tmp
+~$*.docx
+~$*.pdf
+
+# Cache Python
+__pycache__/
+*.pyc
