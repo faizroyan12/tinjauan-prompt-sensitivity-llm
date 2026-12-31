@@ -1,0 +1,5 @@
+Paket ekstraksi: 145 rekaman (URL teks lengkap HTTP ok).
+  prioritas 1 (artikel/prosiding) : 63
+  prioritas 2 (preprint relevan)    : 65
+  prioritas 3 (preprint lain)       : 17
+Berkas: paket_ekstraksi_145.csv (isian), paket_ekstraksi_145.md (baca), urutan_ekstraksi.txt ini.

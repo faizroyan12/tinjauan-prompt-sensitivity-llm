@@ -41,14 +41,13 @@ BAHASA = {
     "Jepang": r"\bjapanese\b", "Korea": r"\bkorean\b", "Turki": r"\bturkish\b",
 }
 DOMAIN = {
-    "kesehatan/medis": r"\bmedical|clinical|health|patient|diagnos|radiology|dermatolog|nurs",
-    "pendidikan/asesmen": r"\beducat|student|grading|essay scoring|assessment",
-    "hukum": r"\blegal\b|\blaw\b|court",
-    "keuangan/ekonomi": r"\bfinanc|economic|market|invest|bank",
-    "kode/software": r"\bcode\b|software|programming|bug|vulnerab",
-    "evaluasi/benchmark": r"\bbenchmark|evaluat|judge|metric|leaderboard",
-    "sosial/opini": r"\bsocial\b|opinion|politic|moral|persuas|attitude|value",
-    "umum/lainnya": r".*",
+    "kesehatan/medis": r"\bmedical\b|\bclinical\b|\bhealthcare\b|\bhealth\b|\bpatient|\bdiagnos|\bradiology\b|\bdermatolog|\bnursing\b",
+    "pendidikan/asesmen": r"\beducation\b|\beducational\b|\bstudent|\bgrading\b|\bessay scoring\b|\bassessment\b",
+    "hukum": r"\blegal\b|\blaw\b|\bcourt\b",
+    "keuangan/ekonomi": r"\bfinancial\b|\bfinance\b|\beconomic|\bmarket\b|\binvest(?:or|ment|ing|ed|s)\b|\bbank(ing)?\b",
+    "kode/software": r"\bcode\b|\bsoftware\b|\bprogramming\b|\bbug\b|\bvulnerab",
+    "evaluasi/benchmark": r"\bbenchmark|\bevaluat|\bjudge\b|\bmetric|\bleaderboard\b",
+    "sosial/opini": r"\bsocial\b|\bopinion\b|\bpolitic|\bmoral\b|\bpersuas|\battitude|\bvalue",
 }
 
 
@@ -67,8 +66,8 @@ def main():
         models = find(teks, MODELS)
         bahasa = find(teks, BAHASA)
         domain = find(teks, DOMAIN)
-        if "umum/lainnya" in domain and len(domain) > 1:
-            domain.remove("umum/lainnya")
+        if not domain:
+            domain = ["umum/lainnya"]
         # jumlah prompt (angka + kata prompt/variants/templates/questions/items/tasks)
         m = re.search(r"(\d{1,4})\s*(?:different\s+|distinct\s+|unique\s+|diverse\s+)?(prompts?|prompt variants?|variants?|templates?|questions?|items?|tasks?)", teks, re.I)
         jml = m.group(0) if m else ""

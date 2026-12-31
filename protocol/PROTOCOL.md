@@ -122,6 +122,18 @@ Berkas: `data/screening/teks_lengkap_194.csv` (per rekaman: `is_oa`, `oa_status`
 sebagian mungkin gugur saat ekstraksi (tidak ada metode primer yang dapat diekstrak); itu dicatat
 saat ekstraksi.
 
+### 7.2 Paket ekstraksi per rekaman (31 Des 2026)
+
+`data/extraction/paket_ekstraksi_145.csv` (isian) + `paket_ekstraksi_145.md` (per rekaman:
+metadata, URL teks lengkap, abstrak 600 karakter, kolom isian) + `urutan_ekstraksi.txt`.
+145 rekaman yang URL-nya HTTP ok, diurutkan menurut prioritas baca: **1** artikel/prosiding
+peer-review (63), **2** preprint tema inti (65), **3** preprint lain (17). Kolom isian:
+`model_dipakai`, `jumlah_model`, `bahasa_diuji`, `domain_tugas`, `jenis_manipulasi_prompt`,
+`jumlah_prompt`, `ukuran_efek_statistik`, `temuan_utama`, `keterbatasan`,
+`relevansi_indonesia`, `status_ekstraksi`, `verifikasi_penilai`. Nilai draf otomatis tersedia
+sebagai `_draf_*` (petunjuk dari judul+abstrak, wajib diverifikasi dari teks lengkap).
+Skrip: `scripts/make_extraction_pack.py`.
+
 ## 8. Sintesis
 
 Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jenis manipulasi, bahasa, dan jenis model. Peta celah penelitian disajikan di bagian diskusi.
