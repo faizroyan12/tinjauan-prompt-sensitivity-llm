@@ -36,6 +36,7 @@ Metode mengikuti PRISMA-ScR (Tricco dkk., 2018).
 | `scripts/check_urls.py` | uji HTTP ringan ketersediaan URL (hasil di `cek_url_194.csv`) |
 | `scripts/extract_draft.py` | draf ekstraksi otomatis dari judul+abstrak (`data/extraction/draf_ekstraksi_194.csv`) |
 | `scripts/make_extraction_pack.py` | paket ekstraksi per rekaman 145 URL HTTP ok (`data/extraction/paket_ekstraksi_145.*`) |
+| `scripts/fill_examples.py` | contoh pengisian 13 rekaman prioritas 1 dari teks lengkap (status `draf_asisten`) |
 | `manuscript/` | (kosong) naskah jurnal |
 | `LICENSE` | CC BY 4.0 |
 

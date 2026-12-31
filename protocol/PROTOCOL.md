@@ -134,6 +134,15 @@ peer-review (63), **2** preprint tema inti (65), **3** preprint lain (17). Kolom
 sebagai `_draf_*` (petunjuk dari judul+abstrak, wajib diverifikasi dari teks lengkap).
 Skrip: `scripts/make_extraction_pack.py`.
 
+**Contoh pengisian (13 rekaman prioritas 1, 31 Des 2026):** `scripts/fill_examples.py` mengisi
+`data/extraction/paket_ekstraksi_145.csv` untuk 13 rekaman (12 dari PDF teks lengkap, 1
+[SR0640] dari halaman artikel — hanya abstrak) dengan status
+`draf_asisten (teks lengkap, 31 Des 2026)`; `verifikasi_penilai` masih kosong. Nilai seperti
+nama model dan jumlah prompt disederhanakan dari teks — penilai perlu memeriksa ulang.
+Contoh: SR0560 (UPHILL, presupposisi kesehatan: 4 model, setuju 23–32% klaim salah yang ada,
+49–55% klaim fabrikasi); SR0713 (Sclar dkk., ICLR 2024: variasi format, hingga 76 poin);
+SR0004 (Flaw or Artifact: sensitivitas sebagian artefak evaluasi).
+
 ## 8. Sintesis
 
 Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jenis manipulasi, bahasa, dan jenis model. Peta celah penelitian disajikan di bagian diskusi.
