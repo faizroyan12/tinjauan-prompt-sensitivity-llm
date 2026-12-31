@@ -32,13 +32,15 @@ Metode mengikuti PRISMA-ScR (Tricco dkk., 2018).
 | `scripts/analyze_shortlist.py` | ringkasan tema, tahun, bahasa dari shortlist |
 | `scripts/verification_pack.py` | paket verifikasi tema inti (194 rekaman) untuk penilai |
 | `scripts/apply_verification.py` | terapkan keputusan verifikasi (`y`/`t`/`ragu`) ke berkas penyaringan |
+| `scripts/fulltext_availability.py` | seleksi teks lengkap: cek URL OA/PDF 194 rekaman |
+| `scripts/check_urls.py` | uji HTTP ringan ketersediaan URL (hasil di `cek_url_194.csv`) |
 | `manuscript/` | (kosong) naskah jurnal |
 | `LICENSE` | CC BY 4.0 |
 
 ## Status
 
-Sudah: protokol, string pencarian, pencarian otomatis OpenAlex & arXiv, deduplikasi + penyaringan awal otomatis, shortlist prioritas A (339 kandidat) + ringkasan tema, paket verifikasi tema inti (194 rekaman) — **disetujui penilai (semua `y`, tanpa eksklusi)**.
-Belum: Scopus/WoS/ACL Anthology/Google Scholar/Garuda (manual), seleksi teks lengkap, ekstraksi, sintesis, naskah.
+Sudah: protokol, string pencarian, pencarian otomatis OpenAlex & arXiv, deduplikasi + penyaringan awal otomatis, shortlist prioritas A (339 kandidat) + ringkasan tema, paket verifikasi tema inti (194 rekaman) — **disetujui penilai (semua `y`, tanpa eksklusi)**, seleksi teks lengkap (171 punya URL: 145 HTTP ok, 23 cek manual, 3 gagal; 23 tanpa URL), draf ekstraksi (`data/extraction/draf_ekstraksi_194.csv`).
+Belum: Scopus/WoS/ACL Anthology/Google Scholar/Garuda (manual), ekstraksi manual dari teks lengkap (verifikasi penilai), sintesis, naskah.
 
 **Keterbatasan yang dicatat:** penilai tunggal; persetujuan 194 rekaman tidak melalui penyaring independen; tema sekunder (sycophancy, bias/fairness) belum diverifikasi.
 

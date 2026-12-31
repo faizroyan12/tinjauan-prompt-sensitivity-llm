@@ -94,6 +94,24 @@ bukan evaluasi framing. Ini menguatkan celah penelitian berbahasa Indonesia (RQ4
 
 Matriks ekstraksi (`data/extraction/matriks_ekstraksi.csv`): penulis/tahun, venue, model, bahasa, domain tugas, jenis manipulasi prompt, jumlah prompt, ukuran efek, temuan utama, keterbatasan, relevansi untuk konteks Indonesia.
 
+### 7.1 Ketersediaan teks lengkap (31 Des 2026)
+
+| Status | Jumlah |
+|---|---|
+| Rekaman lolos verifikasi judul–abstrak | 194 |
+| Ada URL teks lengkap (arXiv / OpenAlex OA) | 171 |
+| — HTTP ok (200/206/3xx) | 145 |
+| — perlu dicek manual (403/405/429/204, proteksi bot) | 23 |
+| — gagal (4xx/5xx/timeout) | 3 |
+| Tanpa URL (perlu dicari manual/akses perpustakaan) | 23 |
+
+Berkas: `data/screening/teks_lengkap_194.csv` (per rekaman: `is_oa`, `oa_status`, `oa_url`,
+`pdf_url`, `keputusan_teks_lengkap`), `data/screening/cek_url_194.csv` (hasil uji HTTP, 31 Des
+2026), `data/screening/ringkasan_teks_lengkap.txt`. Skrip: `scripts/fulltext_availability.py`,
+`scripts/check_urls.py`. Catatan: 194 rekaman disetujui penilai tanpa eksklusi, sehingga
+sebagian mungkin gugur saat ekstraksi (tidak ada metode primer yang dapat diekstrak); itu dicatat
+saat ekstraksi.
+
 ## 8. Sintesis
 
 Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jenis manipulasi, bahasa, dan jenis model. Peta celah penelitian disajikan di bagian diskusi.
@@ -113,8 +131,8 @@ Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jen
 - [x] Shortlist prioritas A untuk verifikasi penilai (339 kandidat) + ringkasan tema/bahasa
 - [x] Paket verifikasi tema inti (194 rekaman) siap diisi penilai
 - [x] Verifikasi manusia: penilai menyetujui semua 194 rekaman tema inti (`y`, tanpa eksklusi)
+- [x] Seleksi teks lengkap: 171 rekaman punya URL (145 HTTP ok, 23 cek manual, 3 gagal), 23 tanpa URL
 - [ ] Jalankan pencarian manual: Scopus, Web of Science, ACL Anthology, Google Scholar, Garuda/Sinta
-- [ ] Kumpulkan dan seleksi teks lengkap dari 194 rekaman yang lolos
 - [ ] Ekstraksi data
 - [ ] Sintesis dan penulisan naskah
 

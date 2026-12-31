@@ -1,0 +1,6 @@
+SELEKSI TEKS LENGKAP (194 rekaman lolos verifikasi judul-abstrak)
+tersedia_otomatis (ada URL PDF/teks lengkap) : 171
+akses_lembaga (OA, perlu dicek landing page) : 0
+cari_manual (tertutup / tanpa URL)           : 23
+Sumber URL: arXiv (pdf_url) + OpenAlex open_access/best_oa_location.
+(Hasil uji HTTP URL ada di ringkasan_teks_lengkap.txt setelah check_urls.py dijalankan.)
