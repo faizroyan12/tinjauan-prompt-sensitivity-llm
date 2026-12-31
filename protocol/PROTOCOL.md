@@ -143,6 +143,15 @@ Contoh: SR0560 (UPHILL, presupposisi kesehatan: 4 model, setuju 23–32% klaim s
 49–55% klaim fabrikasi); SR0713 (Sclar dkk., ICLR 2024: variasi format, hingga 76 poin);
 SR0004 (Flaw or Artifact: sensitivitas sebagian artefak evaluasi).
 
+**Batch 2 (31 Des 2026):** `scripts/fill_examples_batch2.py` menambah 13 rekaman prioritas 1
+berikutnya (12 dari PDF teks lengkap via arXiv/Springer/PMC/Zenodo, 1 abstrak saja: SR0035).
+Total terisi **26 rekaman** (24 teks lengkap + 2 abstrak saja: SR0640, SR0035); 119 belum.
+SR0647 dilewati (teks lengkap 504/403). **Dua rekaman ditandai kandidat tidak eligible** saat
+ekstraksi: SR0022 dan SR0024 adalah "catatan teknis" non-standar tanpa metode terkontrol
+(tanpa data kuantitatif yang bisa diverifikasi) — keputusan akhir di penilai. Relevansi
+Indonesia: 3 rekaman contoh menyebut konteks bahasa non-Inggris (SR0062 Slovakia, SR0640 & SR0649
+Prancis/Italia), tidak ada yang Indonesia.
+
 ## 8. Sintesis
 
 Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jenis manipulasi, bahasa, dan jenis model. Peta celah penelitian disajikan di bagian diskusi.
