@@ -1,0 +1,29 @@
+DRAF EKSTRAKSI OTOMATIS (judul+abstrak) — 194 rekaman
+Status: draf_otomatis; temuan_utama, keterbatasan, ukuran_efek perlu diisi penilai dari teks lengkap.
+
+Model terdeteksi di judul/abstrak:
+  tidak terdeteksi di judul/abstrak: 148
+  GPT/ChatGPT: 27
+  Gemini: 16
+  Llama: 11
+  Qwen: 10
+  Claude: 9
+  Mistral: 8
+  Gemma: 6
+  DeepSeek: 6
+  Grok: 3
+  Phi: 2
+  Command/Cohere: 1
+
+Bahasa disebut:
+  tidak disebut di judul/abstrak: 179
+  Multibahasa: 7
+  Inggris: 3
+  Prancis: 3
+  Arab: 2
+  Turki: 2
+  Indonesia: 1
+  Tionghoa: 1
+
+Rekaman menyebut Indonesia: 1
+  - SR0160 

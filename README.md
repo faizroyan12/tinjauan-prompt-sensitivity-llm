@@ -34,8 +34,11 @@ Metode mengikuti PRISMA-ScR (Tricco dkk., 2018).
 | `scripts/apply_verification.py` | terapkan keputusan verifikasi (`y`/`t`/`ragu`) ke berkas penyaringan |
 | `scripts/fulltext_availability.py` | seleksi teks lengkap: cek URL OA/PDF 194 rekaman |
 | `scripts/check_urls.py` | uji HTTP ringan ketersediaan URL (hasil di `cek_url_194.csv`) |
+| `scripts/extract_draft.py` | draf ekstraksi otomatis dari judul+abstrak (`data/extraction/draf_ekstraksi_194.csv`) |
 | `manuscript/` | (kosong) naskah jurnal |
 | `LICENSE` | CC BY 4.0 |
+
+## Status
 
 ## Status
 

@@ -94,6 +94,16 @@ bukan evaluasi framing. Ini menguatkan celah penelitian berbahasa Indonesia (RQ4
 
 Matriks ekstraksi (`data/extraction/matriks_ekstraksi.csv`): penulis/tahun, venue, model, bahasa, domain tugas, jenis manipulasi prompt, jumlah prompt, ukuran efek, temuan utama, keterbatasan, relevansi untuk konteks Indonesia.
 
+### 7.0 Draf ekstraksi otomatis (31 Des 2026)
+
+`data/extraction/draf_ekstraksi_194.csv` — draf dari **judul + abstrak** (194 rekaman):
+`model`, `bahasa`, `domain_tugas`, `jenis_manipulasi`, `jumlah_prompt_disebut`,
+`ukuran_efek_disebut`, `relevansi_indonesia` (`status_ekstraksi = draf_otomatis`), sedangkan
+`temuan_utama` dan `keterbatasan` **sengaja kosong** untuk diisi penilai dari teks lengkap.
+Terlihat: model khas disebut eksplisit hanya 46/194 (148 "tidak terdeteksi di judul/abstrak"),
+bahasa disebut 15/194, dan hanya 1 rekaman menyebut Indonesia (SR0160). Artinya sebagian besar
+atribut harus diisi manual dari teks lengkap.
+
 ### 7.1 Ketersediaan teks lengkap (31 Des 2026)
 
 | Status | Jumlah |
