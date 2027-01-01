@@ -170,8 +170,16 @@ SR0107 (paket data Zenodo), SR0041 (PREreview JudgeSense), SR0046 (disertasi). T
 **128/145** (96 teks lengkap + 32 abstrak saja); sisa **17** = prioritas 3. Relevansi Indonesia:
 tambahan bahasa non-Inggris — Arab (SR0066), Tionghoa (SR0603); tetap **tidak ada** yang Indonesia.
 
+**Batch 5 (1 Jan 2027):** `scripts/fill_examples_batch5.py` mengisi **17 rekaman prioritas 3 tersisa**
+→ **145/145 rekaman terisi** (89 teks lengkap 1 Jan + 24 teks lengkap 31 Des + 30 abstrak saja 1 Jan +
+2 abstrak saja 31 Des = 113 teks lengkap + 32 abstrak saja). Dari 17: 16 dibaca dari PDF teks lengkap,
+1 (SR0579) dari halaman HTML medRxiv. Semua berstatus `draf_asisten`; `verifikasi_penilai` **masih kosong**
+untuk seluruh 145 → ekstraksi belum final. Ringkasan batch 5: sycophancy mendominasi (PARROT, SycoEval-EM,
+SPINE, SC-matrix multibahasa, premise sycophancy sejarah, sycophancy keuangan agentic); tidak ada kandidat
+non-studi-primer tambahan yang ditandai di batch ini.
+
 **Ringkasan baca (1 Jan 2027):** `scripts/summarize_extraction_filled.py` menulis
-`data/extraction/ringkasan_ekstraksi_terisi.md` — tabel 63 rekaman terisi (status, model, bahasa,
+`data/extraction/ringkasan_ekstraksi_terisi.md` — tabel 145 rekaman terisi (status, model, bahasa,
 domain, jenis manipulasi, jumlah prompt, ukuran efek, temuan, keterbatasan, relevansi Indonesia).
 Berkas ini hanya alat baca; nilai tetap draf asisten yang wajib diverifikasi penilai.
 
@@ -196,7 +204,8 @@ Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jen
 - [x] Verifikasi manusia: penilai menyetujui semua 194 rekaman tema inti (`y`, tanpa eksklusi)
 - [x] Seleksi teks lengkap: 171 rekaman punya URL (145 HTTP ok, 23 cek manual, 3 gagal), 23 tanpa URL
 - [ ] Jalankan pencarian manual: Scopus, Web of Science, ACL Anthology, Google Scholar, Garuda/Sinta
-- [ ] Ekstraksi data
+- [x] Draf ekstraksi asisten untuk 145/145 rekaman paket (`draf_asisten`, 113 teks lengkap + 32 abstrak saja)
+- [ ] Verifikasi penilai atas draf ekstraksi (kolom `verifikasi_penilai` masih kosong)
 - [ ] Sintesis dan penulisan naskah
 
 ## 11. Referensi Kunci
