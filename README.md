@@ -39,6 +39,7 @@ Metode mengikuti PRISMA-ScR (Tricco dkk., 2018).
 | `scripts/fill_examples.py` | contoh pengisian 13 rekaman prioritas 1 dari teks lengkap (status `draf_asisten`) |
 | `scripts/fill_examples_batch2.py` | batch 2: 13 rekaman prioritas 1 berikutnya (status `draf_asisten`) |
 | `scripts/fill_examples_batch3.py` | batch 3: 37 rekaman prioritas 1 tersisa (total 63/145 terisi) |
+| `scripts/summarize_extraction_filled.py` | tabel baca ekstraksi terisi → `data/extraction/ringkasan_ekstraksi_terisi.md` |
 | `manuscript/` | (kosong) naskah jurnal |
 | `LICENSE` | CC BY 4.0 |
 

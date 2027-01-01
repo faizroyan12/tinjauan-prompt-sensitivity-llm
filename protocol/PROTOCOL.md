@@ -161,6 +161,11 @@ sisa **82** = 65 prioritas 2 + 17 prioritas 3. 50 terbaca teks lengkap, 13 abstr
 Relevansi Indonesia: tambahan konteks bahasa non-Inggris (Prancis: SR0076, SR0094; Turki: SR0520;
 Uzbek: SR0566; Rusia: SR0647) — tetap **tidak ada** yang Indonesia.
 
+**Ringkasan baca (1 Jan 2027):** `scripts/summarize_extraction_filled.py` menulis
+`data/extraction/ringkasan_ekstraksi_terisi.md` — tabel 63 rekaman terisi (status, model, bahasa,
+domain, jenis manipulasi, jumlah prompt, ukuran efek, temuan, keterbatasan, relevansi Indonesia).
+Berkas ini hanya alat baca; nilai tetap draf asisten yang wajib diverifikasi penilai.
+
 ## 8. Sintesis
 
 Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jenis manipulasi, bahasa, dan jenis model. Peta celah penelitian disajikan di bagian diskusi.
