@@ -152,6 +152,15 @@ ekstraksi: SR0022 dan SR0024 adalah "catatan teknis" non-standar tanpa metode te
 Indonesia: 3 rekaman contoh menyebut konteks bahasa non-Inggris (SR0062 Slovakia, SR0640 & SR0649
 Prancis/Italia), tidak ada yang Indonesia.
 
+**Batch 3 (1 Jan 2027):** `scripts/fill_examples_batch3.py` mengisi **seluruh 37 rekaman prioritas 1
+tersisa** → prioritas 1 (63 artikel/prosiding) **lengkap**. Dari 37: 26 dibaca dari PDF teks lengkap
+(status `draf_asisten (teks lengkap, 1 Jan 2027)`), 11 hanya abstrak (status `draf_asisten (abstrak
+saja, 1 Jan 2027)`): SR0052, SR0073, SR0076, SR0092, SR0094, SR0188, SR0211 (hanya judul — abstrak
+tidak tersedia di OpenAlex/S2/Crossref), SR0386, SR0424, SR0566, SR0647. Total terisi **63/145**;
+sisa **82** = 65 prioritas 2 + 17 prioritas 3. 50 terbaca teks lengkap, 13 abstrak saja.
+Relevansi Indonesia: tambahan konteks bahasa non-Inggris (Prancis: SR0076, SR0094; Turki: SR0520;
+Uzbek: SR0566; Rusia: SR0647) — tetap **tidak ada** yang Indonesia.
+
 ## 8. Sintesis
 
 Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jenis manipulasi, bahasa, dan jenis model. Peta celah penelitian disajikan di bagian diskusi.
