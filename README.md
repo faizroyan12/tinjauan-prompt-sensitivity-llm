@@ -42,13 +42,16 @@ Metode mengikuti PRISMA-ScR (Tricco dkk., 2018).
 | `scripts/fill_examples_batch4.py` | batch 4: 65 rekaman prioritas 2 (total 128/145 terisi) |
 | `scripts/fill_examples_batch5.py` | batch 5: 17 rekaman prioritas 3 tersisa (total 145/145 terisi) |
 | `scripts/summarize_extraction_filled.py` | tabel baca ekstraksi terisi → `data/extraction/ringkasan_ekstraksi_terisi.md` |
+| `scripts/synthesize_145.py` | sintesis bertabulasi 145 rekaman → `data/extraction/sintesis_145.md`, `tabel_sintesis_145.csv` |
+| `data/extraction/sintesis_naratif.md` | draf sintesis naratif per RQ (dari kolom ekstraksi) |
 | `manuscript/` | (kosong) naskah jurnal |
 | `LICENSE` | CC BY 4.0 |
 
 ## Status
 
 Sudah: protokol, string pencarian, pencarian otomatis OpenAlex & arXiv, deduplikasi + penyaringan awal otomatis, shortlist prioritas A (339 kandidat) + ringkasan tema, paket verifikasi tema inti (194 rekaman) — **disetujui penilai (semua `y`, tanpa eksklusi)**, seleksi teks lengkap (171 punya URL: 145 HTTP ok, 23 cek manual, 3 gagal; 23 tanpa URL), draf ekstraksi (`data/extraction/draf_ekstraksi_194.csv`), **draf ekstraksi asisten 145/145 rekaman paket** (113 teks lengkap + 32 abstrak saja; `data/extraction/paket_ekstraksi_145.csv`, status `draf_asisten`).
-Belum: Scopus/WoS/ACL Anthology/Google Scholar/Garuda (manual), verifikasi penilai atas draf ekstraksi (kolom `verifikasi_penilai` kosong), sintesis, naskah.
+Sintesis bertabulasi + draf sintesis naratif sudah dibuat (`data/extraction/sintesis_145.md`, `sintesis_naratif.md`), tetapi semua angka masih draf asisten dan belum diverifikasi penilai.
+Belum: Scopus/WoS/ACL Anthology/Google Scholar/Garuda (manual), verifikasi penilai atas draf ekstraksi (kolom `verifikasi_penilai` kosong), naskah (`manuscript/`).
 
 **Keterbatasan yang dicatat:** penilai tunggal; persetujuan 194 rekaman tidak melalui penyaring independen; tema sekunder (sycophancy, bias/fairness) belum diverifikasi.
 

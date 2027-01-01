@@ -187,6 +187,19 @@ Berkas ini hanya alat baca; nilai tetap draf asisten yang wajib diverifikasi pen
 
 Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jenis manipulasi, bahasa, dan jenis model. Peta celah penelitian disajikan di bagian diskusi.
 
+**Sintesis bertabulasi (1 Jan 2027):** `scripts/synthesize_145.py` → `data/extraction/sintesis_145.md`
++ `data/extraction/tabel_sintesis_145.csv` (karakteristik sumber, tema, kategori domain, rentang jumlah
+model, keluarga model, bahasa, arah temuan, silang tema × domain). Kategori domain dan arah temuan
+adalah **saran otomatis berbasis kata kunci** — wajib diverifikasi penilai. Angka kunci: 75 preprint /
+40 prosiding / 21 artikel; 2026 = 105; tema: PS 65, framing 50, robustness 35, presupposition 22,
+order/format 11 (36 multi-tema); hanya Inggris 133, non-Inggris 12; 7 kandidat non-studi-primer
+(SR0022, SR0024, SR0041, SR0046, SR0061, SR0107, SR0535), 3 kandidat duplikat (SR0851, SR0221, SR0844).
+
+**Sintesis naratif (1 Jan 2027):** `data/extraction/sintesis_naratif.md` — draf sintesis per RQ
+(RQ1 definisi/operasionalisasi, RQ2 karakteristik, RQ3 temuan & moderator, RQ4 celah) yang disusun
+hanya dari kolom ekstraksi `paket_ekstraksi_145.csv`; semua angka masih draf asisten dan 32 rekaman
+hanya dari abstrak. Belum ada naskah di `manuscript/`.
+
 ## 9. Rencana Pelaporan
 
 - Checklist PRISMA-ScR (`prisma_scR_checklist.md`).
@@ -206,7 +219,8 @@ Sintesis naratif + tabulasi (bukan meta-analisis). Pengelompokan berdasarkan jen
 - [ ] Jalankan pencarian manual: Scopus, Web of Science, ACL Anthology, Google Scholar, Garuda/Sinta
 - [x] Draf ekstraksi asisten untuk 145/145 rekaman paket (`draf_asisten`, 113 teks lengkap + 32 abstrak saja)
 - [ ] Verifikasi penilai atas draf ekstraksi (kolom `verifikasi_penilai` masih kosong)
-- [ ] Sintesis dan penulisan naskah
+- [x] Sintesis bertabulasi + draf sintesis naratif (`data/extraction/sintesis_145.md`, `sintesis_naratif.md`)
+- [ ] Penulisan naskah (`manuscript/` masih kosong)
 
 ## 11. Referensi Kunci
 
