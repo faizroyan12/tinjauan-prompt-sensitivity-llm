@@ -161,6 +161,15 @@ sisa **82** = 65 prioritas 2 + 17 prioritas 3. 50 terbaca teks lengkap, 13 abstr
 Relevansi Indonesia: tambahan konteks bahasa non-Inggris (Prancis: SR0076, SR0094; Turki: SR0520;
 Uzbek: SR0566; Rusia: SR0647) — tetap **tidak ada** yang Indonesia.
 
+**Batch 4 (1 Jan 2027):** `scripts/fill_examples_batch4.py` mengisi **seluruh 65 rekaman prioritas 2**
+→ prioritas 2 (preprint tema inti) **lengkap**. Dari 65: 46 dibaca dari PDF teks lengkap, 19 hanya
+abstrak/halaman (arXiv/OpenReview/OSF/Zenodo). Catatan kualitas: **SR0851 adalah duplikat preprint
+dari SR0016** (EMNLP 2023) dan **SR0221 kemungkinan duplikat SR0921** (working manuscript vs arXiv) —
+perlu deduplikasi saat sintesis. **4 kandidat non-studi-primer** ditandai: SR0061 (deposit data OSF),
+SR0107 (paket data Zenodo), SR0041 (PREreview JudgeSense), SR0046 (disertasi). Total terisi
+**128/145** (96 teks lengkap + 32 abstrak saja); sisa **17** = prioritas 3. Relevansi Indonesia:
+tambahan bahasa non-Inggris — Arab (SR0066), Tionghoa (SR0603); tetap **tidak ada** yang Indonesia.
+
 **Ringkasan baca (1 Jan 2027):** `scripts/summarize_extraction_filled.py` menulis
 `data/extraction/ringkasan_ekstraksi_terisi.md` — tabel 63 rekaman terisi (status, model, bahasa,
 domain, jenis manipulasi, jumlah prompt, ukuran efek, temuan, keterbatasan, relevansi Indonesia).
