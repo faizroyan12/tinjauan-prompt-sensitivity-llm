@@ -209,6 +209,16 @@ dibangkitkan `scripts/make_references.py` dari metadata — format kasar, wajib 
 angka belum diverifikasi penilai, belum ada penomoran halaman/gaya jurnal final, dan gambar diagram
 belum dibuat.
 
+**Alat verifikasi penilai ekstraksi (2 Jan 2027):** `scripts/qc_ekstraksi.py` →
+`data/extraction/qc_ekstraksi_145.md/.csv` (flag prioritas: abstrak_saja 32, efek_kosong 28,
+tanpa_doi 18, efek_tanpa_satuan_jelas 12, jumlah_prompt_kosong 10, jumlah_model_tidak_jelas 8,
+kandidat_non_studi_primer 7, kandidat_duplikat 3, bahasa_tidak_pasti 1; 84 rekaman tanpa flag).
+`scripts/make_verification_sheet.py` → `data/extraction/verifikasi_ekstraksi_145.csv` + `.md`
+(145 baris urut prioritas QC; kolom `verifikasi_penilai` dan `catatan_penilai` **kosong, siap diisi
+penilai**: `y`/`koreksi`/`ragu`/`t`). `scripts/apply_extraction_verification.py` menerapkan lembar ke
+`paket_ekstraksi_145.csv` (mengisi `verifikasi_penilai`, menambahkan catatan bertanda `VERIFIKASI`).
+Status saat ini: **0/145 terverifikasi** — lembar belum diisi.
+
 ## 9. Rencana Pelaporan
 
 - Checklist PRISMA-ScR (`prisma_scR_checklist.md`).
@@ -227,7 +237,7 @@ belum dibuat.
 - [x] Seleksi teks lengkap: 171 rekaman punya URL (145 HTTP ok, 23 cek manual, 3 gagal), 23 tanpa URL
 - [ ] Jalankan pencarian manual: Scopus, Web of Science, ACL Anthology, Google Scholar, Garuda/Sinta
 - [x] Draf ekstraksi asisten untuk 145/145 rekaman paket (`draf_asisten`, 113 teks lengkap + 32 abstrak saja)
-- [ ] Verifikasi penilai atas draf ekstraksi (kolom `verifikasi_penilai` masih kosong)
+- [~] Verifikasi penilai atas draf ekstraksi — alat & lembar siap (`verifikasi_ekstraksi_145.csv`), 0/145 terisi
 - [x] Sintesis bertabulasi + draf sintesis naratif (`data/extraction/sintesis_145.md`, `sintesis_naratif.md`)
 - [x] Draf naskah `manuscript/naskah_draf.md` + diagram alur teks + daftar referensi 145
 - [ ] Verifikasi penilai atas angka ekstraksi & naskah; format jurnal final; gambar diagram
