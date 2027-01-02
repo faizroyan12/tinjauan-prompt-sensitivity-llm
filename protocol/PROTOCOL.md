@@ -198,7 +198,16 @@ order/format 11 (36 multi-tema); hanya Inggris 133, non-Inggris 12; 7 kandidat n
 **Sintesis naratif (1 Jan 2027):** `data/extraction/sintesis_naratif.md` — draf sintesis per RQ
 (RQ1 definisi/operasionalisasi, RQ2 karakteristik, RQ3 temuan & moderator, RQ4 celah) yang disusun
 hanya dari kolom ekstraksi `paket_ekstraksi_145.csv`; semua angka masih draf asisten dan 32 rekaman
-hanya dari abstrak. Belum ada naskah di `manuscript/`.
+hanya dari abstrak.
+
+**Draf naskah (2 Jan 2027):** `manuscript/naskah_draf.md` — draf lengkap (Abstrak, Pendahuluan,
+Metode, Hasil, Diskusi, Keterbatasan, Kesimpulan, Pernyataan, Referensi) disusun dari `sintesis_145.md`
++ `sintesis_naratif.md`; setiap klaim diberi ID SRxxxx. `manuscript/diagram_alur_prisma.md` (diagram
+alur teks/mermaid + angka per tahap). `manuscript/referensi_145.md` + `referensi_145.bib` (145 entri,
+dibangkitkan `scripts/make_references.py` dari metadata — format kasar, wajib diperiksa).
+`protocol/prisma_scR_checklist.md` diperbarui (status `[x]/[~]/[ ]`). Naskah masih **draf**:
+angka belum diverifikasi penilai, belum ada penomoran halaman/gaya jurnal final, dan gambar diagram
+belum dibuat.
 
 ## 9. Rencana Pelaporan
 
@@ -220,7 +229,8 @@ hanya dari abstrak. Belum ada naskah di `manuscript/`.
 - [x] Draf ekstraksi asisten untuk 145/145 rekaman paket (`draf_asisten`, 113 teks lengkap + 32 abstrak saja)
 - [ ] Verifikasi penilai atas draf ekstraksi (kolom `verifikasi_penilai` masih kosong)
 - [x] Sintesis bertabulasi + draf sintesis naratif (`data/extraction/sintesis_145.md`, `sintesis_naratif.md`)
-- [ ] Penulisan naskah (`manuscript/` masih kosong)
+- [x] Draf naskah `manuscript/naskah_draf.md` + diagram alur teks + daftar referensi 145
+- [ ] Verifikasi penilai atas angka ekstraksi & naskah; format jurnal final; gambar diagram
 
 ## 11. Referensi Kunci
 
