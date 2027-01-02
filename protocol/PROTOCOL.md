@@ -137,7 +137,7 @@ Skrip: `scripts/make_extraction_pack.py`.
 **Contoh pengisian (13 rekaman prioritas 1, 31 Des 2026):** `scripts/fill_examples.py` mengisi
 `data/extraction/paket_ekstraksi_145.csv` untuk 13 rekaman (12 dari PDF teks lengkap, 1
 [SR0640] dari halaman artikel — hanya abstrak) dengan status
-`draf_asisten (teks lengkap, 31 Des 2026)`; `verifikasi_penilai` masih kosong. Nilai seperti
+`draf_asisten (teks lengkap, 31 Des 2026)`; saat itu `verifikasi_penilai` masih kosong. Nilai seperti
 nama model dan jumlah prompt disederhanakan dari teks — penilai perlu memeriksa ulang.
 Contoh: SR0560 (UPHILL, presupposisi kesehatan: 4 model, setuju 23–32% klaim salah yang ada,
 49–55% klaim fabrikasi); SR0713 (Sclar dkk., ICLR 2024: variasi format, hingga 76 poin);
@@ -173,8 +173,8 @@ tambahan bahasa non-Inggris — Arab (SR0066), Tionghoa (SR0603); tetap **tidak 
 **Batch 5 (1 Jan 2027):** `scripts/fill_examples_batch5.py` mengisi **17 rekaman prioritas 3 tersisa**
 → **145/145 rekaman terisi** (89 teks lengkap 1 Jan + 24 teks lengkap 31 Des + 30 abstrak saja 1 Jan +
 2 abstrak saja 31 Des = 113 teks lengkap + 32 abstrak saja). Dari 17: 16 dibaca dari PDF teks lengkap,
-1 (SR0579) dari halaman HTML medRxiv. Semua berstatus `draf_asisten`; `verifikasi_penilai` **masih kosong**
-untuk seluruh 145 → ekstraksi belum final. Ringkasan batch 5: sycophancy mendominasi (PARROT, SycoEval-EM,
+1 (SR0579) dari halaman HTML medRxiv. Semua berstatus `draf_asisten`; saat batch 5 selesai
+`verifikasi_penilai` **masih kosong** untuk seluruh 145 → ekstraksi belum final. Ringkasan batch 5: sycophancy mendominasi (PARROT, SycoEval-EM,
 SPINE, SC-matrix multibahasa, premise sycophancy sejarah, sycophancy keuangan agentic); tidak ada kandidat
 non-studi-primer tambahan yang ditandai di batch ini.
 
@@ -214,10 +214,30 @@ belum dibuat.
 tanpa_doi 18, efek_tanpa_satuan_jelas 12, jumlah_prompt_kosong 10, jumlah_model_tidak_jelas 8,
 kandidat_non_studi_primer 7, kandidat_duplikat 3, bahasa_tidak_pasti 1; 84 rekaman tanpa flag).
 `scripts/make_verification_sheet.py` → `data/extraction/verifikasi_ekstraksi_145.csv` + `.md`
-(145 baris urut prioritas QC; kolom `verifikasi_penilai` dan `catatan_penilai` **kosong, siap diisi
-penilai**: `y`/`koreksi`/`ragu`/`t`). `scripts/apply_extraction_verification.py` menerapkan lembar ke
-`paket_ekstraksi_145.csv` (mengisi `verifikasi_penilai`, menambahkan catatan bertanda `VERIFIKASI`).
-Status saat ini: **0/145 terverifikasi** — lembar belum diisi.
+(145 baris urut prioritas QC; awalnya kolom `verifikasi_penilai` dan `catatan_penilai` kosong, siap
+diisi penilai: `y`/`koreksi`/`ragu`/`t`; `--md-only` merender ulang `.md` dari CSV tanpa menghapus
+isian). `scripts/apply_extraction_verification.py` menerapkan lembar ke `paket_ekstraksi_145.csv`
+(mengisi `verifikasi_penilai`, menambahkan catatan bertanda `VERIFIKASI`).
+
+**Usulan verifikasi asisten (2 Jan 2027):** sesuai permintaan penilai ("kamu nilai nanti saya
+verif"), asisten mengisi `verifikasi_penilai` + `catatan_penilai` untuk **145/145** rekaman melalui
+`scripts/usulan_verifikasi_asisten.py` (lembar `verifikasi_ekstraksi_145.csv/.md`; `.md` dirender
+dengan `make_verification_sheet.py --md-only`). Sebaran usulan: **131 `y`, 2 `koreksi`, 2 `ragu`,
+10 `t`**; setiap catatan berawalan `USULAN ASISTEN 2 Jan 2027` dan diakhiri "Menunggu verifikasi
+penilai." Usulan `y` didasarkan pada verifikasi otomatis vs sumber (angka, keluarga model, dataset,
+bahasa) dan pembacaan ringkas — **bukan pembacaan baris-per-baris manusia**. Rincian:
+`t` = 7 kandidat non-studi-primer (SR0022, SR0024, SR0041, SR0046, SR0061, SR0107, SR0535) + 3
+kandidat duplikat (SR0851, SR0844, SR0221); `ragu` = SR0094 & SR0211 (tanpa abstrak/sumber
+terproteksi); `koreksi` = SR0049 (domain sudah dikoreksi) & SR0035 (diperluas dari abstrak penuh
+OpenAlex: 4 model, 96 prompt, 384 respons); `y` termasuk SR0640 (flag "Eropa" vs "European" =
+false positive; dicocokkan dengan abstrak penuh). Dari 10 rekaman berstatus
+`cocok_sebagian (sumber terbatas)`, 7 dari 10 dicek ulang dengan abstrak penuh (SR0035, SR0052, SR0188,
+SR0204, SR0228, SR0369, SR0566), 2 tetap `ragu`, 1 (SR0041) `t`; SR0640 (status `perlu_koreksi`) juga
+dicek dengan abstrak penuh. Usulan diterapkan dengan
+`scripts/apply_extraction_verification.py`; `summarize_extraction_filled.py` dan
+`synthesize_145.py` dijalankan ulang. **Status verifikasi penilai manusia: 0/145** — penilai tetap
+harus memeriksa dan boleh menimpa nilai; fokus awal: 2 `ragu`, 2 `koreksi`, 10 `t`, dan 32 rekaman
+abstrak saja.
 
 **Verifikasi ASISTEN vs sumber (2 Jan 2027):** `scripts/verify_extraction_vs_source.py` mengunduh ulang
 sumber (PDF/HTML) 145 rekaman lalu mencocokkan isian (angka, keluarga model, nama dataset, nama bahasa)
@@ -228,8 +248,8 @@ di sumber, false positive). Sumber: 130 unduhan penuh, 13 abstrak OpenAlex 600 k
 "libri, CommonVoice, TED-LIUM, AMI" → **LibriSpeech, CallHome, AMI, ContactCenter** (dikoreksi di
 `fill_examples_batch3.py` + CSV, catatan bertanda `KOREKSI ASISTEN`). Kolom baru `verifikasi_asisten`
 di `paket_ekstraksi_145.csv`; laporan `data/extraction/verifikasi_asisten_145.md/.csv`. **Ini bukan
-verifikasi penilai** — `verifikasi_penilai` tetap kosong; ringkasan temuan tidak dinilai setia-tidaknya
-oleh skrip ini.
+verifikasi penilai** — skrip ini tidak mengisi `verifikasi_penilai`; ringkasan temuan tidak dinilai
+setia-tidaknya oleh skrip ini.
 
 ## 9. Rencana Pelaporan
 
@@ -249,7 +269,7 @@ oleh skrip ini.
 - [x] Seleksi teks lengkap: 171 rekaman punya URL (145 HTTP ok, 23 cek manual, 3 gagal), 23 tanpa URL
 - [ ] Jalankan pencarian manual: Scopus, Web of Science, ACL Anthology, Google Scholar, Garuda/Sinta
 - [x] Draf ekstraksi asisten untuk 145/145 rekaman paket (`draf_asisten`, 113 teks lengkap + 32 abstrak saja)
-- [~] Verifikasi penilai atas draf ekstraksi — alat & lembar siap (`verifikasi_ekstraksi_145.csv`), 0/145 terisi
+- [~] Verifikasi penilai atas draf ekstraksi — lembar sudah diisi **usulan asisten** 145/145 (131 y, 2 koreksi, 2 ragu, 10 t); **0/145 diverifikasi penilai manusia**
 - [x] Verifikasi ASISTEN vs sumber (2 Jan 2027): 382/406 angka cocok; 1 koreksi (SR0049); lihat `verifikasi_asisten_145.md`
 - [x] Sintesis bertabulasi + draf sintesis naratif (`data/extraction/sintesis_145.md`, `sintesis_naratif.md`)
 - [x] Draf naskah `manuscript/naskah_draf.md` + diagram alur teks + daftar referensi 145

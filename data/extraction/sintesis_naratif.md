@@ -2,7 +2,9 @@
 
 **Status:** draf sintesis oleh asisten (1 Jan 2027), disusun **hanya** dari kolom ekstraksi
 `data/extraction/paket_ekstraksi_145.csv` (145 rekaman, semuanya masih `draf_asisten`;
-`verifikasi_penilai` kosong). Angka dan nama model di bawah ini **belum diverifikasi penilai** dan
+`verifikasi_penilai` berisi usulan asisten 145/145 — 131 `y`, 2 `koreksi`, 2 `ragu`, 10 `t` — dan
+**belum diverifikasi penilai manusia**; 0/145 terverifikasi). Angka dan nama model di bawah ini
+**belum diverifikasi penilai** dan
 sebagian berasal dari abstrak saja (32 rekaman). Semua rujukan memakai `record_id` (SRxxxx) agar dapat
 dilacak ke baris ekstraksi. Tabulasi pendukung: `data/extraction/sintesis_145.md` dan
 `tabel_sintesis_145.csv`.
@@ -57,9 +59,9 @@ di korpus ini (mis. SR0013, SR0232, SR0262, SR0405).
 1 disertasi. Tahun: 2023 (4), 2024 (9), 2025 (27), **2026 (105)** — korpus sangat baru dan sebagian
 besar belum peer-review.
 
-**Model.** Jumlah model yang diuji: 1 model (14), 2–4 (41), 5–9 (29), ≥10 (20), "beberapa" tanpa
-rincian (32), tidak disebut (9). Keluarga yang paling sering disebut: GPT/OpenAI (79), Llama (63),
-Qwen (46), Mistral (35), Claude (34), Gemini (33), Gemma (30), DeepSeek (21), Phi (8), Grok (7),
+**Model.** Jumlah model yang diuji: 1 model (14), 2–4 (42), 5–9 (29), ≥10 (20), "beberapa" tanpa
+rincian (32), tidak disebut (8). Keluarga yang paling sering disebut: GPT/OpenAI (80), Llama (63),
+Qwen (46), Mistral (35), Claude (35), Gemini (34), Gemma (30), DeepSeek (21), Phi (8), Grok (7),
 PaLM (2). Pola: model open-weight (Llama/Qwen/Mistral/Gemma) mendominasi studi multi-model; model
 frontier (GPT/Claude/Gemini) sering muncul sebagai pembanding atau LLM-as-a-Judge. Beberapa studi
 memakai VLM/multimodal (mis. SR0025, SR0064, SR0073, SR0077, SR0092, SR0190, SR0292, SR0439, SR0533,

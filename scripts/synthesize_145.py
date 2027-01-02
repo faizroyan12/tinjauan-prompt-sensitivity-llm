@@ -122,7 +122,11 @@ def main():
     # status bukti
     abstrak_only = sum(1 for r in rows if "abstrak saja" in r["status_ekstraksi"])
     teks_lengkap = n - abstrak_only
-    belum_verif = sum(1 for r in rows if not r["verifikasi_penilai"].strip())
+    # Kolom verifikasi_penilai diisi USULAN ASISTEN (2 Jan 2027); belum diverifikasi penilai manusia.
+    nilai_verif = Counter((r["verifikasi_penilai"] or "").strip() or "(kosong)" for r in rows)
+    usulan_terisi = sum(v for k, v in nilai_verif.items() if k != "(kosong)")
+    rincian_usulan = "; ".join(f"{k} {nilai_verif[k]}" for k in ("y", "koreksi", "ragu", "t") if nilai_verif[k])
+    belum_verif_manusia = n  # semua masih usulan asisten sampai penilai manusia memverifikasi
 
     # kandidat non-eligible / duplikat (dari keterbatasan/catatan)
     non_eligible = [r["record_id"] for r in rows if "tidak eligible" in (r["keterbatasan"] + r["catatan_penilai"]).lower() or "non-studi-primer" in r["catatan_penilai"].lower()]
@@ -130,12 +134,14 @@ def main():
 
     md = []
     A = md.append
-    A("# Sintesis bertabulasi — 145 rekaman ekstraksi (draf asisten, 1 Jan 2027)")
+    A("# Sintesis bertabulasi — 145 rekaman ekstraksi (draf asisten, diperbarui 2 Jan 2027)")
     A("")
     A("Sumber: `data/extraction/paket_ekstraksi_145.csv`. Dihitung oleh `scripts/synthesize_145.py`. "
-      "**Semua isian ekstraksi masih `draf_asisten` dan belum diverifikasi penilai** (kolom `verifikasi_penilai` kosong untuk "
-      f"{belum_verif}/{n} rekaman). Kategori domain dan arah temuan adalah **saran otomatis berbasis kata kunci** — "
-      "bukan hasil penilaian manual; wajib diperiksa penilai sebelum dipakai di naskah. Jumlah tema tidak saling eksklusif.")
+      "**Semua isian ekstraksi masih `draf_asisten`.** Kolom `verifikasi_penilai` berisi **USULAN ASISTEN** untuk "
+      f"{usulan_terisi}/{n} rekaman ({rincian_usulan}) dan **belum diverifikasi penilai manusia** "
+      f"({belum_verif_manusia}/{n} belum terverifikasi penilai). Kategori domain dan arah temuan adalah "
+      "**saran otomatis berbasis kata kunci** — bukan hasil penilaian manual; wajib diperiksa penilai sebelum "
+      "dipakai di naskah. Jumlah tema tidak saling eksklusif.")
     A("")
     A("## 1. Karakteristik sumber")
     A("")
@@ -144,7 +150,8 @@ def main():
     A(f"| Total rekaman paket ekstraksi | {n} |")
     A(f"| Dibaca teks lengkap (draf asisten) | {teks_lengkap} |")
     A(f"| Hanya abstrak/halaman | {abstrak_only} |")
-    A(f"| Belum diverifikasi penilai | {belum_verif} |")
+    A(f"| Terisi usulan asisten (`verifikasi_penilai`) | {usulan_terisi} ({rincian_usulan}) |")
+    A(f"| Belum diverifikasi penilai manusia | {belum_verif_manusia} |")
     for k, v in sorted(by_tipe.items(), key=lambda t: -t[1]):
         A(f"| Tipe: {k} | {v} |")
     A("")
@@ -251,7 +258,7 @@ def main():
     print("domain:", by_kat.most_common())
     print("bucket:", by_bucket.most_common())
     print("arah:", by_arah.most_common())
-    print("non-Inggris:", len(non_ing), "| abstrak saja:", abstrak_only, "| belum verif:", belum_verif)
+    print("non-Inggris:", len(non_ing), "| abstrak saja:", abstrak_only, "| usulan verifikasi:", usulan_terisi, "| belum diverifikasi penilai manusia:", belum_verif_manusia)
     print("non-eligible:", non_eligible)
     print("duplikat:", duplikat)
 

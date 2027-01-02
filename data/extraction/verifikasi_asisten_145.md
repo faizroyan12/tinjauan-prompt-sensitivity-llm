@@ -42,3 +42,9 @@ Arti status: `cocok` = semua cek lolos dari teks lengkap; `cocok (sumber terbata
 - `relevansi_indonesia = y` berarti 'contoh bahasa non-Inggris', bukan berarti sumber menyebut Indonesia.
 - Angka yang tidak ditemukan pada rekaman bersumber abstrak 600 karakter belum tentu salah: abstrak OpenAlex terpotong; perlu teks lengkap.
 - Verifikasi ini tidak menilai apakah ringkasan temuan setia pada sumber — itu tetap tugas penilai.
+
+## Pembaruan setelah laporan ini dihasilkan (2 Jan 2027)
+
+- **SR0035** diperluas dari abstrak penuh OpenAlex (2358 karakter; lihat `fill_examples_batch2.py`): 4 model, 24 skenario × 4 formulasi = 96 prompt, 384 respons. Recheck dengan abstrak penuh: **11/11 angka cocok**, semua keluarga model cocok. Status lama di tabel atas (`cocok_sebagian`, 0/0) berasal dari ekstraksi sebelum perluasan.
+- Recheck lain dengan abstrak penuh (di luar unduhan skrip): SR0052 (11/11), SR0188 (5/5), SR0369 (9/9), SR0566 (0/0) cocok; SR0204 (4/4 angka, '4' adalah hitungan 4 model) dan SR0228 (1/1, '3' adalah hitungan 3 kondisi) cocok dengan catatan; SR0041 (2/2) cocok tetapi ditolak sebagai non-studi-primer; SR0094 & SR0211 tetap tanpa sumber.
+- Status recheck ini dirangkum sebagai **usulan asisten** di `data/extraction/verifikasi_ekstraksi_145.md`; angka pada tabel di atas tidak diubah agar tetap sesuai keluaran skrip.

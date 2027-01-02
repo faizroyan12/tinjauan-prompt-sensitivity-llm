@@ -13,7 +13,7 @@ flowchart TD
     E --> F["Disetujui penilai tunggal: 194 (semua y, tanpa eksklusi)"]
     F --> G["Seleksi teks lengkap: 171 punya URL<br/>145 HTTP ok · 23 cek manual · 3 gagal<br/>23 tanpa URL"]
     G --> H["Paket ekstraksi: 145 rekaman<br/>113 dibaca teks lengkap · 32 abstrak/halaman"]
-    H --> I["Draf ekstraksi terisi: 145/145<br/>(status draf_asisten; verifikasi_penilai kosong)"]
+    H --> I["Draf ekstraksi terisi: 145/145<br/>(status draf_asisten; verifikasi_penilai = usulan asisten 131 y / 2 koreksi / 2 ragu / 10 t; belum diverifikasi penilai manusia)"]
     H --> J["Belum diekstrak: 49 rekaman tema inti<br/>(23 cek manual, 3 gagal, 23 tanpa URL)"]
     G --> K["Pencarian manual belum dijalankan:<br/>Scopus, Web of Science, ACL Anthology,<br/>Google Scholar, Garuda/Sinta"]
 ```
@@ -34,6 +34,7 @@ flowchart TD
 | — gagal | 3 |
 | Tanpa URL | 23 |
 | Diekstrak (draf asisten) | 145 (113 teks lengkap + 32 abstrak saja) |
+| Usulan verifikasi asisten (belum diverifikasi penilai manusia) | 145 (131 y; 2 koreksi; 2 ragu; 10 t) |
 | Belum diekstrak | 49 |
 | Kandidat non-studi-primer / tidak eligible | 7 (SR0022, SR0024, SR0041, SR0046, SR0061, SR0107, SR0535) |
 | Kandidat duplikat | 3 (SR0851, SR0221, SR0844) |

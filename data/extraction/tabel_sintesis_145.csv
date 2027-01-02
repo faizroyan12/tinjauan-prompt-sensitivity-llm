@@ -21,7 +21,7 @@ SR0027;2026;preprint;"prompt sensitivity/variation; prompt robustness/perturbati
 SR0029;2026;preprint;"prompt sensitivity/variation; order/format";Kesehatan & kedokteran;2-4 model;2;Inggris;menurunkan performa/kualitas;draf_asisten (teks lengkap, 1 Jan 2027)
 SR0030;2026;preprint;prompt sensitivity/variation;Pemrograman & keamanan;5-9 model;5;Inggris;menurunkan performa/kualitas;draf_asisten (teks lengkap, 1 Jan 2027)
 SR0032;2026;book-chapter;prompt sensitivity/variation;Penilaian LLM (LLM-as-a-Judge);2-4 model;3;Inggris;tidak terklasifikasi (saran otomatis);draf_asisten (teks lengkap, 31 Des 2026)
-SR0035;2026;article;prompt sensitivity/variation;Kesehatan & kedokteran;tidak disebut;tidak disebut;Inggris (kemungkinan Turki);tidak terklasifikasi (saran otomatis);draf_asisten (abstrak saja, 31 Des 2026)
+SR0035;2026;article;prompt sensitivity/variation;Kesehatan & kedokteran;2-4 model;4;Inggris;tidak terklasifikasi (saran otomatis);draf_asisten (abstrak saja, 31 Des 2026)
 SR0038;2026;conference-paper;prompt sensitivity/variation;Klasifikasi & NLU umum;tidak disebut;tidak disebut eksplisit;Inggris;menurunkan performa/kualitas;draf_asisten (teks lengkap, 31 Des 2026)
 SR0040;2024;report;"prompt sensitivity/variation; prompt robustness/perturbation";Matematika, logika & penalaran;1 model;1;Inggris;menurunkan performa/kualitas;draf_asisten (teks lengkap, 1 Jan 2027)
 SR0041;2026;peer-review;prompt sensitivity/variation;Penilaian LLM (LLM-as-a-Judge);>=10 model;25;Inggris;menurunkan performa/kualitas;draf_asisten (abstrak saja, 1 Jan 2027)

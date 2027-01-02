@@ -1,6 +1,6 @@
-# Sintesis bertabulasi — 145 rekaman ekstraksi (draf asisten, 1 Jan 2027)
+# Sintesis bertabulasi — 145 rekaman ekstraksi (draf asisten, diperbarui 2 Jan 2027)
 
-Sumber: `data/extraction/paket_ekstraksi_145.csv`. Dihitung oleh `scripts/synthesize_145.py`. **Semua isian ekstraksi masih `draf_asisten` dan belum diverifikasi penilai** (kolom `verifikasi_penilai` kosong untuk 145/145 rekaman). Kategori domain dan arah temuan adalah **saran otomatis berbasis kata kunci** — bukan hasil penilaian manual; wajib diperiksa penilai sebelum dipakai di naskah. Jumlah tema tidak saling eksklusif.
+Sumber: `data/extraction/paket_ekstraksi_145.csv`. Dihitung oleh `scripts/synthesize_145.py`. **Semua isian ekstraksi masih `draf_asisten`.** Kolom `verifikasi_penilai` berisi **USULAN ASISTEN** untuk 145/145 rekaman (y 131; koreksi 2; ragu 2; t 10) dan **belum diverifikasi penilai manusia** (145/145 belum terverifikasi penilai). Kategori domain dan arah temuan adalah **saran otomatis berbasis kata kunci** — bukan hasil penilaian manual; wajib diperiksa penilai sebelum dipakai di naskah. Jumlah tema tidak saling eksklusif.
 
 ## 1. Karakteristik sumber
 
@@ -9,7 +9,8 @@ Sumber: `data/extraction/paket_ekstraksi_145.csv`. Dihitung oleh `scripts/synthe
 | Total rekaman paket ekstraksi | 145 |
 | Dibaca teks lengkap (draf asisten) | 113 |
 | Hanya abstrak/halaman | 32 |
-| Belum diverifikasi penilai | 145 |
+| Terisi usulan asisten (`verifikasi_penilai`) | 145 (y 131; koreksi 2; ragu 2; t 10) |
+| Belum diverifikasi penilai manusia | 145 |
 | Tipe: preprint | 75 |
 | Tipe: conference-paper | 40 |
 | Tipe: article | 21 |
@@ -54,22 +55,22 @@ Sumber: `data/extraction/paket_ekstraksi_145.csv`. Dihitung oleh `scripts/synthe
 | Rentang jumlah model | Rekaman |
 |---|---|
 | 1 model | 14 |
-| 2-4 model | 41 |
+| 2-4 model | 42 |
 | 5-9 model | 29 |
 | >=10 model | 20 |
 | beberapa (tidak dirinci) | 32 |
-| tidak disebut | 9 |
+| tidak disebut | 8 |
 
 **Keluarga model yang disebut (saran otomatis dari kolom `model_dipakai`; multi-label, nama model adalah draf asisten):**
 
 | Keluarga | Rekaman menyebut |
 |---|---|
-| GPT / ChatGPT / OpenAI | 79 |
+| GPT / ChatGPT / OpenAI | 80 |
 | Llama (Meta) | 63 |
 | Qwen (Alibaba) | 46 |
 | Mistral | 35 |
-| Claude (Anthropic) | 34 |
-| Gemini (Google) | 33 |
+| Claude (Anthropic) | 35 |
+| Gemini (Google) | 34 |
 | Gemma (Google) | 30 |
 | DeepSeek | 21 |
 | Phi (Microsoft) | 8 |
@@ -150,7 +151,7 @@ Sumber: `data/extraction/paket_ekstraksi_145.csv`. Dihitung oleh `scripts/synthe
 | SR0029 | 2026 | PS; OF | Kesehatan & kedokteran | 2-4 model | Inggris | menurunkan performa/kualitas |
 | SR0030 | 2026 | PS | Pemrograman & keamanan | 5-9 model | Inggris | menurunkan performa/kualitas |
 | SR0032 | 2026 | PS | Penilaian LLM (LLM-as-a-Judge) | 2-4 model | Inggris | tidak terklasifikasi (saran otomatis) |
-| SR0035 | 2026 | PS | Kesehatan & kedokteran | tidak disebut | Inggris (kemungkinan Turki) | tidak terklasifikasi (saran otomatis) |
+| SR0035 | 2026 | PS | Kesehatan & kedokteran | 2-4 model | Inggris | tidak terklasifikasi (saran otomatis) |
 | SR0038 | 2026 | PS | Klasifikasi & NLU umum | tidak disebut | Inggris | menurunkan performa/kualitas |
 | SR0040 | 2024 | PS; PR | Matematika, logika & penalaran | 1 model | Inggris | menurunkan performa/kualitas |
 | SR0041 | 2026 | PS | Penilaian LLM (LLM-as-a-Judge) | >=10 model | Inggris | menurunkan performa/kualitas |

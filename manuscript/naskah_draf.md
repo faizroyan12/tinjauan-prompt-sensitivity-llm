@@ -2,7 +2,9 @@
 
 **Draf naskah — 2 Jan 2027.** Disusun dari `data/extraction/sintesis_145.md` dan
 `data/extraction/sintesis_naratif.md`. **Semua angka hasil ekstraksi masih `draf_asisten` dan belum
-diverifikasi penilai**; 32 dari 145 rekaman hanya terbaca abstraknya. Setiap klaim diberi ID rekaman
+diverifikasi penilai manusia**; kolom `verifikasi_penilai` berisi **usulan asisten** (131 `y`, 2
+`koreksi`, 2 `ragu`, 10 `t`) yang menunggu verifikasi penilai, dan 32 dari 145 rekaman hanya terbaca
+abstraknya. Setiap klaim diberi ID rekaman
 (SRxxxx) agar dapat dilacak ke `data/extraction/paket_ekstraksi_145.csv`. Rujukan bernomor di akhir
 naskah berasal dari `manuscript/referensi_145.md`.
 
@@ -104,8 +106,11 @@ berisi **145 rekaman** (63 artikel/prosiding, 65 preprint tema inti, 17 preprint
 Setiap rekaman diekstrak ke `data/extraction/paket_ekstraksi_145.csv` pada kolom: model dan jumlah
 model, bahasa, domain tugas, jenis manipulasi prompt, jumlah prompt, ukuran efek, temuan utama,
 keterbatasan, dan relevansi Indonesia. Nilai diisi oleh asisten (draf) dari teks lengkap PDF
-(113 rekaman) atau dari abstrak/halaman (32 rekaman), dengan status `draf_asisten`; kolom
-`verifikasi_penilai` **masih kosong untuk seluruh 145 rekaman**. Sintesis dilakukan secara naratif
+(113 rekaman) atau dari abstrak/halaman (32 rekaman), dengan status `draf_asisten`. Kolom
+`verifikasi_penilai` sudah diisi **usulan asisten** untuk seluruh 145 rekaman (131 `y`, 2 `koreksi`,
+2 `ragu`, 10 `t`; setiap catatan ditandai `USULAN ASISTEN`), tetapi **belum diverifikasi penilai
+manusia (0/145)** dan usulan `t` belum dipakai untuk mengeluarkan rekaman dari tabulasi. Sintesis
+dilakukan secara naratif
 dan tabulasi (`scripts/synthesize_145.py` → `sintesis_145.md`); kategori domain dan arah temuan
 adalah saran otomatis berbasis kata kunci yang wajib diverifikasi. Tidak ada meta-analisis.
 
@@ -114,8 +119,9 @@ adalah saran otomatis berbasis kata kunci yang wajib diverifikasi. Tidak ada met
 Tujuh rekaman ditandai sebagai kandidat non-studi-primer/tidak eligible (SR0022, SR0024 — catatan
 teknis non-standar; SR0041 — PREreview; SR0046 — disertasi; SR0061, SR0107 — deposit data;
 SR0535 — makalah konseptual) dan tiga sebagai kandidat duplikat (SR0851 duplikat preprint SR0016;
-SR0844 duplikat preprint SR0135; SR0221 kemungkinan duplikat SR0921). Keputusan akhir ada pada
-penilai; angka pada bagian Hasil belum dikoreksi untuk kandidat-kandidat ini.
+SR0844 duplikat preprint SR0135; SR0221 kemungkinan duplikat SR0921). Usulan verifikasi asisten
+memberi nilai `t` untuk kesepuluh rekaman tersebut. Keputusan akhir ada pada penilai; angka pada
+bagian Hasil belum dikoreksi untuk kandidat-kandidat ini.
 
 ---
 
@@ -136,7 +142,8 @@ diekstrak.
 | Dibaca teks lengkap / abstrak saja | 113 / 32 |
 | Preprint / prosiding / artikel / lain-lain | 75 / 40 / 21 / 9 |
 | Tahun 2023 / 2024 / 2025 / 2026 | 4 / 9 / 27 / 105 |
-| Belum diverifikasi penilai | 145 |
+| Usulan verifikasi asisten (belum diverifikasi penilai) | 145 (131 y; 2 koreksi; 2 ragu; 10 t) |
+| Belum diverifikasi penilai manusia | 145 |
 
 ### 3.3 Tema manipulasi, domain, dan model (RQ2)
 
@@ -147,9 +154,9 @@ dari satu tema. Kategori domain (saran otomatis): kesehatan & kedokteran 24; kla
 LLM-as-a-Judge 11; matematika/logika/penalaran 9; pengambilan keputusan & ekonomi 8; pemrograman &
 keamanan 8; perilaku/identitas agen 7; multimodal 3; lainnya 4.
 
-Jumlah model yang diuji: 1 model (14), 2–4 (41), 5–9 (29), ≥10 (20), "beberapa" tanpa rincian (32),
-tidak disebut (9). Keluarga yang paling sering disebut: GPT/OpenAI (79), Llama (63), Qwen (46),
-Mistral (35), Claude (34), Gemini (33), Gemma (30), DeepSeek (21), Phi (8), Grok (7), PaLM (2).
+Jumlah model yang diuji: 1 model (14), 2-4 (42), 5-9 (29), ≥10 (20), "beberapa" tanpa rincian (32),
+tidak disebut (8). Keluarga yang paling sering disebut: GPT/OpenAI (80), Llama (63), Qwen (46),
+Mistral (35), Claude (35), Gemini (34), Gemma (30), DeepSeek (21), Phi (8), Grok (7), PaLM (2).
 
 **Bahasa.** 133 rekaman hanya menguji bahasa Inggris (atau tidak menyebut bahasa lain). Dua belas
 rekaman menyebut bahasa non-Inggris atau multibahasa: Slovakia (SR0062), Arab (SR0066), Prancis
@@ -274,8 +281,10 @@ menjanjikan tetapi belum dibandingkan secara langsung.
   diekstrak; pencarian manual Scopus, Web of Science, ACL Anthology, Google Scholar, dan Garuda/Sinta
   belum dijalankan.
 - **Ekstraksi belum diverifikasi**: seluruh 145 rekaman berstatus `draf_asisten`; kolom
-  `verifikasi_penilai` kosong; 32 rekaman hanya terbaca abstraknya.
-- **Kandidat belum diputuskan**: 7 kandidat non-studi-primer dan 3 kandidat duplikat (Bagian 2.5).
+  `verifikasi_penilai` berisi usulan asisten (131 `y`, 2 `koreksi`, 2 `ragu`, 10 `t`) tetapi **0/145
+  sudah diverifikasi penilai manusia**; 32 rekaman hanya terbaca abstraknya.
+- **Kandidat belum diputuskan**: 7 kandidat non-studi-primer dan 3 kandidat duplikat (Bagian 2.5);
+  asisten mengusulkan `t` untuk kesepuluhnya, keputusan akhir pada penilai.
 - **Kategori domain dan arah temuan** adalah saran otomatis berbasis kata kunci, bukan penilaian
   manual.
 - **Tema sekunder** (sycophancy, bias/fairness) belum diverifikasi pada tahap penyaringan.

@@ -88,12 +88,13 @@ C = {
     jumlah_prompt="prompt generasi teks politik (Prancis & Italia)", efek="",
     temuan="Perbandingan teks politisi Prancis/Italia dengan ChatGPT 3.5: rata-rata teks ChatGPT memakai presupposisi dengan pola berbeda dari politisi (abstrak tidak lengkap).",
     keterbatasan="Hanya abstrak yang dibaca (halaman artikel HTML); analisis korpus, bukan eksperimen.", relevansi="y (contoh bahasa non-Inggris: Prancis/Italia)"),
-"SR0035": dict(
-    model="tidak disebut di abstrak (LLM untuk konseling ortodonti)", jumlah_model="tidak disebut",
-    bahasa="Inggris (kemungkinan Turki)", domain="kesehatan (konseling pasien ortodonti, skenario)", jenis="variasi formulasi prompt pasien",
-    jumlah_prompt="beberapa skenario prompt", efek="",
-    temuan="Studi eksperimental in silico: sensitivitas prompt LLM terhadap formulasi pertanyaan pasien ortodonti; detail hasil belum diekstrak (hanya abstrak yang terbaca).",
-    keterbatasan="Hanya abstrak yang tersedia (PDF terproteksi); perlu teks lengkap.", relevansi="t"),
+"SR0035": dict(  # diperluas 2 Jan 2027 dari abstrak penuh OpenAlex (2358 char), bukan abstrak 600 char
+    model="ChatGPT, Gemini, Copilot (Bing), Claude", jumlah_model="4",
+    bahasa="Inggris", domain="kesehatan (konseling pasien ortodonti; 24 skenario klinis)", jenis="variasi formulasi prompt pasien (4: brief layperson, detailed patient, professional clinical, anxiety-driven)",
+    jumlah_prompt="24 skenario x 4 formulasi = 96 prompt; 4 model -> 384 respons",
+    efek="safety antar-formulasi tidak berbeda signifikan (chi2(3)=3,40; p=0,334); 5/384 (1,3%) respons tidak aman; prompt robustness index rata-rata 0,15; panjang respons berbeda (p=0,0029); kejelasan: ChatGPT > Claude (p=0,020)",
+    temuan="Sensitivitas prompt LLM untuk konseling pasien ortodonti minimal: skor keselamatan tidak berbeda signifikan antar-4 formulasi prompt maupun antar-model; 5/384 respons (1,3%) tidak aman; robustness index 0,15; panjang dan kejelasan respons berbeda (ChatGPT lebih jelas dari Claude, p=0,020).",
+    keterbatasan="In silico; 24 skenario; 4 model; hanya abstrak (PDF terproteksi); dinilai 2 ahli ortodonti (konsensus).", relevansi="t"),
 }
 
 NOTE_FULL = ("Batch 2 contoh format oleh asisten (31 Des 2026), dibaca dari teks lengkap PDF; "
