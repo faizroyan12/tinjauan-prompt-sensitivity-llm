@@ -219,6 +219,18 @@ penilai**: `y`/`koreksi`/`ragu`/`t`). `scripts/apply_extraction_verification.py`
 `paket_ekstraksi_145.csv` (mengisi `verifikasi_penilai`, menambahkan catatan bertanda `VERIFIKASI`).
 Status saat ini: **0/145 terverifikasi** — lembar belum diisi.
 
+**Verifikasi ASISTEN vs sumber (2 Jan 2027):** `scripts/verify_extraction_vs_source.py` mengunduh ulang
+sumber (PDF/HTML) 145 rekaman lalu mencocokkan isian (angka, keluarga model, nama dataset, nama bahasa)
+dengan teks sumber. Hasil: **382/406 angka cocok (94,1%)**; status `cocok` 112, `cocok (sumber terbatas)`
+22, `cocok_sebagian (sumber terbatas)` 10, `perlu_koreksi` 1 (SR0640 — kata "Eropa" ditulis "European"
+di sumber, false positive). Sumber: 130 unduhan penuh, 13 abstrak OpenAlex 600 karakter (403/bot),
+2 tanpa sumber (SR0094, SR0211). Satu kesalahan nyata ditemukan & dikoreksi: **domain SR0049** semula
+"libri, CommonVoice, TED-LIUM, AMI" → **LibriSpeech, CallHome, AMI, ContactCenter** (dikoreksi di
+`fill_examples_batch3.py` + CSV, catatan bertanda `KOREKSI ASISTEN`). Kolom baru `verifikasi_asisten`
+di `paket_ekstraksi_145.csv`; laporan `data/extraction/verifikasi_asisten_145.md/.csv`. **Ini bukan
+verifikasi penilai** — `verifikasi_penilai` tetap kosong; ringkasan temuan tidak dinilai setia-tidaknya
+oleh skrip ini.
+
 ## 9. Rencana Pelaporan
 
 - Checklist PRISMA-ScR (`prisma_scR_checklist.md`).
@@ -238,6 +250,7 @@ Status saat ini: **0/145 terverifikasi** — lembar belum diisi.
 - [ ] Jalankan pencarian manual: Scopus, Web of Science, ACL Anthology, Google Scholar, Garuda/Sinta
 - [x] Draf ekstraksi asisten untuk 145/145 rekaman paket (`draf_asisten`, 113 teks lengkap + 32 abstrak saja)
 - [~] Verifikasi penilai atas draf ekstraksi — alat & lembar siap (`verifikasi_ekstraksi_145.csv`), 0/145 terisi
+- [x] Verifikasi ASISTEN vs sumber (2 Jan 2027): 382/406 angka cocok; 1 koreksi (SR0049); lihat `verifikasi_asisten_145.md`
 - [x] Sintesis bertabulasi + draf sintesis naratif (`data/extraction/sintesis_145.md`, `sintesis_naratif.md`)
 - [x] Draf naskah `manuscript/naskah_draf.md` + diagram alur teks + daftar referensi 145
 - [ ] Verifikasi penilai atas angka ekstraksi & naskah; format jurnal final; gambar diagram

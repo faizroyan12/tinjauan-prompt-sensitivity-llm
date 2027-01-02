@@ -48,6 +48,7 @@ Metode mengikuti PRISMA-ScR (Tricco dkk., 2018).
 | `scripts/qc_ekstraksi.py` | flag prioritas verifikasi → `data/extraction/qc_ekstraksi_145.md/.csv` |
 | `scripts/make_verification_sheet.py` | lembar verifikasi penilai 145 rekaman → `verifikasi_ekstraksi_145.csv/.md` |
 | `scripts/apply_extraction_verification.py` | terapkan `verifikasi_penilai`/catatan dari lembar ke paket ekstraksi |
+| `scripts/verify_extraction_vs_source.py` | verifikasi ASISTEN: cocokkan isian dengan sumber diunduh ulang → `verifikasi_asisten_145.md/.csv` + kolom `verifikasi_asisten` |
 | `manuscript/naskah_draf.md` | draf naskah lengkap (2 Jan 2027; semua angka masih draf asisten) |
 | `manuscript/diagram_alur_prisma.md` | diagram alur PRISMA-ScR (teks/mermaid) + angka per tahap |
 | `LICENSE` | CC BY 4.0 |
@@ -57,7 +58,7 @@ Metode mengikuti PRISMA-ScR (Tricco dkk., 2018).
 Sudah: protokol, string pencarian, pencarian otomatis OpenAlex & arXiv, deduplikasi + penyaringan awal otomatis, shortlist prioritas A (339 kandidat) + ringkasan tema, paket verifikasi tema inti (194 rekaman) — **disetujui penilai (semua `y`, tanpa eksklusi)**, seleksi teks lengkap (171 punya URL: 145 HTTP ok, 23 cek manual, 3 gagal; 23 tanpa URL), draf ekstraksi (`data/extraction/draf_ekstraksi_194.csv`), **draf ekstraksi asisten 145/145 rekaman paket** (113 teks lengkap + 32 abstrak saja; `data/extraction/paket_ekstraksi_145.csv`, status `draf_asisten`).
 Sintesis bertabulasi + draf sintesis naratif sudah dibuat (`data/extraction/sintesis_145.md`, `sintesis_naratif.md`), tetapi semua angka masih draf asisten dan belum diverifikasi penilai.
 Draf naskah lengkap ada di `manuscript/naskah_draf.md` (2 Jan 2027) — masih draf: angka belum diverifikasi penilai, format jurnal final & gambar diagram belum dibuat.
-Alat verifikasi penilai sudah siap (`data/extraction/verifikasi_ekstraksi_145.csv`, diurutkan prioritas QC; 0/145 terverifikasi — menunggu diisi penilai).
+Alat verifikasi penilai sudah siap (`data/extraction/verifikasi_ekstraksi_145.csv`, diurutkan prioritas QC; 0/145 terverifikasi — menunggu diisi penilai). **Verifikasi asisten** vs sumber sudah dijalankan: 382/406 angka cocok (94,1%), 112 `cocok` + 22 `cocok (sumber terbatas)` + 10 `cocok_sebagian` + 1 false positive; 1 kesalahan dikoreksi (domain SR0049) — lihat `data/extraction/verifikasi_asisten_145.md`. Ini bukan verifikasi penilai.
 Belum: Scopus/WoS/ACL Anthology/Google Scholar/Garuda (manual), verifikasi penilai atas draf ekstraksi (kolom `verifikasi_penilai` kosong), format jurnal final.
 
 **Keterbatasan yang dicatat:** penilai tunggal; persetujuan 194 rekaman tidak melalui penyaring independen; tema sekunder (sycophancy, bias/fairness) belum diverifikasi.

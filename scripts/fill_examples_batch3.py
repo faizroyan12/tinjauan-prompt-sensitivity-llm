@@ -16,7 +16,7 @@ CSV = os.path.join(BASE, "data", "extraction", "paket_ekstraksi_145.csv")
 C = {
 "SR0049": dict(
     model="WavLM-large + Vicuna-7B (juga diuji Llama 3 8B)", jumlah_model="1-2",
-    bahasa="Inggris", domain="ASR (4 dataset: libri, CommonVoice, TED-LIUM, AMI)", jenis="desain prompt ASR (beberapa prompt tetap) + prompt projector learnable",
+    bahasa="Inggris", domain="ASR (4 dataset: LibriSpeech, CallHome, AMI, ContactCenter)", jenis="desain prompt ASR (beberapa prompt tetap) + prompt projector learnable",  # domain dikoreksi 2 Jan 2027 (verifikasi asisten; sumber: LibriSpeech, CallHome, AMI, ContactCenter)
     jumlah_prompt="beberapa prompt tetap per dataset", efek="prompt choice signifikan memengaruhi WER; prompt projector meningkatkan performa & mengurangi variabilitas",
     temuan="Pilihan prompt berdampak signifikan pada performa ASR LLM dan menimbulkan instabilitas; tidak ada satu prompt terbaik untuk semua kasus; modul prompt projector yang dilatih mengalahkan prompt manual terbaik tanpa mengubah model ASR.",
     keterbatasan="Satu arsitektur (WavLM-large+Vicuna-7B), ASR berbahasa Inggris.", relevansi="t"),
